@@ -1,0 +1,333 @@
+{
+  "editionNumber": 2,
+  "publishDate": "December 15, 2026",
+  "headline": "Weekly Oversight, Court Dockets & Transparency Briefing",
+  "editorialSummary": "Automated Sunday synthesis of congressional legislation, administration ethics inquiries, Epstein document disclosures, and federal court rulings.",
+  "topMetrics": [
+    {
+      "label": "Bills & Trackers",
+      "value": "7"
+    },
+    {
+      "label": "Active Injunctions",
+      "value": "2"
+    },
+    {
+      "label": "SCOTUS Dockets",
+      "value": "1"
+    }
+  ],
+  "pillars": [
+    {
+      "id": "affordability",
+      "number": 1,
+      "title": "Affordability & Corporate Consolidation",
+      "status": "Blocked",
+      "statusCategory": "blocked",
+      "congressAction": {
+        "actor": "House Oversight & Commerce",
+        "date": "Dec 15, 2026",
+        "summary": "Committee & oversight tracking active: How Congress Can Stop Trump from Dismantling the Antitrust Division - BIG by Matt Stoller"
+      },
+      "frictionPoint": {
+        "actor": "OMB & Executive Veto Threat",
+        "date": "Dec 15, 2026",
+        "summary": "Latest development (The American Prospect): Tariff Refunds to Consumers: What Congress Needs to Investigate - The American Prospect"
+      },
+      "realWorldImpact": "Households remain exposed to elevated corporate surcharges and concentrated consumer pricing.",
+      "keyDocketOrBill": "Congress.gov Active Tracker",
+      "docketDate": "Tracked Dec 15, 2026",
+      "sources": [
+        "Congress.gov",
+        "Clerk.House.gov",
+        "FTC.gov"
+      ],
+      "sampleVotes": [
+        {
+          "member": "How Congress Can Stop Trump from Dismantling the Antitrust Division - BI",
+          "districtOrState": "BIG by Matt Stoller",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Tariff Refunds to Consumers: What Congress Needs to Investigate - The Am",
+          "districtOrState": "The American Prospect",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "From the Campaign Trail: Candidates Pledge to Rein in Corporate Greed, L",
+          "districtOrState": "Families USA",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "id": "corruption",
+      "number": 2,
+      "title": "Corruption & Pay-to-Play Oversight",
+      "status": "Subpoena Issued",
+      "statusCategory": "subpoena",
+      "congressAction": {
+        "actor": "House Judiciary & Oversight",
+        "date": "Dec 15, 2026",
+        "summary": "Committee & oversight tracking active: Trump White House plots to run out clock on Democratic investigations, sources say - Reuters"
+      },
+      "frictionPoint": {
+        "actor": "DOJ & Agency Stonewalling",
+        "date": "Dec 15, 2026",
+        "summary": "Active federal litigation in Shiver v. The Regents Of The University Of Michigan (2:26-cv-14734) testing executive compliance and disclosure."
+      },
+      "realWorldImpact": "Sole-source federal contracts and executive ethics waivers remain shielded from full public audit.",
+      "keyDocketOrBill": "2:26-cv-14734 \u2022 Shiver v. The Regents Of The Univers",
+      "docketDate": "Filed Dec 15, 2026",
+      "sources": [
+        "House Oversight",
+        "American Oversight",
+        "Reuters / AP"
+      ],
+      "sampleVotes": [
+        {
+          "member": "Trump White House plots to run out clock on Democratic investigations, s",
+          "districtOrState": "Reuters",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Democrats in Congress want to investigate Trump. They could face legal r",
+          "districtOrState": "Democracy Docket",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Trump Administration Plans Full-Spectrum Resistance of Congressional Ove",
+          "districtOrState": "The American Prospect",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "number": 3,
+      "title": "Healthcare Benefit Restoration",
+      "status": "Blocked",
+      "statusCategory": "blocked",
+      "congressAction": {
+        "actor": "House Energy & Commerce",
+        "date": "Dec 15, 2026",
+        "summary": "Committee & oversight tracking active: Medicare will end coverage of obesity drugs after 2027. It needs a new plan - STAT"
+      },
+      "frictionPoint": {
+        "actor": "HHS / CMS Administrative Delays",
+        "date": "Dec 15, 2026",
+        "summary": "Latest development (Georgetown University): Congress Can Tackle Health Care Affordability Right Away - Georgetown University"
+      },
+      "realWorldImpact": "Eligible patients face ongoing coverage redetermination hurdles and higher out-of-pocket drug costs.",
+      "keyDocketOrBill": "HHS / CMS Federal Register",
+      "docketDate": "Tracked Dec 15, 2026",
+      "sources": [
+        "Congress.gov",
+        "HHS.gov"
+      ],
+      "sampleVotes": [
+        {
+          "member": "Medicare will end coverage of obesity drugs after 2027. It needs a new p",
+          "districtOrState": "STAT",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Congress Can Tackle Health Care Affordability Right Away - Georgetown Un",
+          "districtOrState": "Georgetown University",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Healthcare and the 120th Congress: What New Committee Leadership Means f",
+          "districtOrState": "Foley Hoag",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "id": "voting-rights",
+      "number": 4,
+      "title": "Voting Rights & Election Administration",
+      "status": "SCOTUS Pending",
+      "statusCategory": "scotus",
+      "congressAction": {
+        "actor": "House & Senate Judiciary",
+        "date": "Dec 15, 2026",
+        "summary": "Committee & oversight tracking active: Justice Department Attempts to Eviscerate the Right to Vote - Brennan Center for Justice"
+      },
+      "frictionPoint": {
+        "actor": "SCOTUS Shadow Docket & State Suits",
+        "date": "Dec 15, 2026",
+        "summary": "Latest development (PBS): How a Supreme Court case could make it harder to register to vote - PBS"
+      },
+      "realWorldImpact": "Mail-ballot receipt windows and voter-roll challenge rules remain unsettled across key states.",
+      "keyDocketOrBill": "SupremeCourt.gov Docket",
+      "docketDate": "Tracked Dec 15, 2026",
+      "sources": [
+        "Democracy Docket",
+        "SupremeCourt.gov"
+      ],
+      "sampleVotes": [
+        {
+          "member": "Justice Department Attempts to Eviscerate the Right to Vote - Brennan Ce",
+          "districtOrState": "Brennan Center for Justice",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "How a Supreme Court case could make it harder to register to vote - PBS",
+          "districtOrState": "PBS",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Justices spar over Arizona voting requirements - SCOTUSblog",
+          "districtOrState": "SCOTUSblog",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "id": "immigration",
+      "number": 5,
+      "title": "ICE & Immigration Enforcement",
+      "status": "Injunction Active",
+      "statusCategory": "injunction",
+      "congressAction": {
+        "actor": "House Appropriations & Oversight",
+        "date": "Dec 15, 2026",
+        "summary": "Committee & oversight tracking active: Social Media Users Ask for Emergency Relief from Retaliatory Federal Investigation - American Civil Liberties Union"
+      },
+      "frictionPoint": {
+        "actor": "DHS Directives & Circuit Appeals",
+        "date": "Dec 15, 2026",
+        "summary": "Active federal litigation in (HC) Montano Sevilla v. Doe (1:26-cv-10413) testing executive compliance and disclosure."
+      },
+      "realWorldImpact": "Mixed-status families and asylum applicants face rapid policy shifts pending appellate rulings.",
+      "keyDocketOrBill": "1:26-cv-10413 \u2022 (HC) Montano Sevilla v. Doe",
+      "docketDate": "Filed Dec 15, 2026",
+      "sources": [
+        "CourtListener RECAP",
+        "Clerk.House.gov"
+      ],
+      "sampleVotes": [
+        {
+          "member": "Social Media Users Ask for Emergency Relief from Retaliatory Federal Inv",
+          "districtOrState": "American Civil Liberties Union",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Litigation Tracker: Legal Challenges to Trump Administration Actions - J",
+          "districtOrState": "Just Security",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Challenge to Maryland's face mask ban for ICE agents takes peculiar turn",
+          "districtOrState": "WBAL-TV",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "id": "ai-datacenters",
+      "number": 6,
+      "title": "AI & Data Centers",
+      "status": "Blocked",
+      "statusCategory": "blocked",
+      "congressAction": {
+        "actor": "House Science & Energy Committees",
+        "date": "Dec 15, 2026",
+        "summary": "Committee & oversight tracking active: AI stocks are getting hammered. Data center delays and power grid fears are why - Yahoo Finance"
+      },
+      "frictionPoint": {
+        "actor": "FERC & Executive Preemption Order",
+        "date": "Dec 15, 2026",
+        "summary": "Latest development (CNN): See how data centers are building their own power plants to fuel AI energy needs - CNN"
+      },
+      "realWorldImpact": "Residential ratepayers in data-center corridors face rising utility infrastructure surcharges.",
+      "keyDocketOrBill": "FERC & Congress.gov Tracker",
+      "docketDate": "Tracked Dec 15, 2026",
+      "sources": [
+        "Congress.gov",
+        "FERC.gov"
+      ],
+      "sampleVotes": [
+        {
+          "member": "AI stocks are getting hammered. Data center delays and power grid fears ",
+          "districtOrState": "Yahoo Finance",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "See how data centers are building their own power plants to fuel AI ener",
+          "districtOrState": "CNN",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Texas data centers could triple state electric grid demand and take up l",
+          "districtOrState": "CNBC",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        }
+      ]
+    },
+    {
+      "id": "epstein-transparency",
+      "number": 7,
+      "title": "Epstein Files & Transparency",
+      "status": "Injunction Active",
+      "statusCategory": "injunction",
+      "congressAction": {
+        "actor": "House Oversight Committee",
+        "date": "Dec 15, 2026",
+        "summary": "Committee & oversight tracking active: These Documents Are Missing From the Epstein Files - The New York Times"
+      },
+      "frictionPoint": {
+        "actor": "DOJ Redaction Stays & FOIA Litigation",
+        "date": "Dec 10, 2026",
+        "summary": "Active federal litigation in DOE v. Phillips Academy (1:26-cv-15808) testing executive compliance and disclosure."
+      },
+      "realWorldImpact": "Survivors and the public await unredacted financial ledgers, flight records, and institutional accountability.",
+      "keyDocketOrBill": "1:26-cv-15808 \u2022 DOE v. Phillips Academy",
+      "docketDate": "Filed Dec 10, 2026",
+      "sources": [
+        "CourtListener RECAP",
+        "House Oversight",
+        "DOJ Releases"
+      ],
+      "sampleVotes": [
+        {
+          "member": "These Documents Are Missing From the Epstein Files - The New York Times",
+          "districtOrState": "The New York Times",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "These Records Are Reportedly Missing From Epstein Files Releases - Forbe",
+          "districtOrState": "Forbes",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "What Democrats are planning next on the Epstein files - Axios",
+          "districtOrState": "Axios",
+          "vote": "Tracked",
+          "voteDate": "Dec 15, 2026"
+        }
+      ]
+    }
+  ]
+}
