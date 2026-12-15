@@ -1,5 +1,5 @@
 {
-  "editionNumber": 3,
+  "editionNumber": 4,
   "publishDate": "December 15, 2026",
   "headline": "Weekly Oversight, Court Dockets & Transparency Briefing",
   "editorialSummary": "Automated Sunday synthesis of congressional legislation, administration ethics inquiries, Epstein document disclosures, and federal court rulings.",
@@ -32,12 +32,12 @@
       "frictionPoint": {
         "actor": "OMB & Executive Veto Threat",
         "date": "Dec 15, 2026",
-        "summary": "Active litigation in Clingman v. Healthie LLC (1:26-cv-08087, District Court, E.D. New York) testing executive compliance and disclosure."
+        "summary": "Latest development (WSJ): Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats - WSJ"
       },
       "realWorldImpact": "Households remain exposed to elevated corporate surcharges and concentrated consumer pricing.",
-      "keyDocketOrBill": "1:26-cv-08087 \u2022 Clingman v. Healthie LLC",
-      "docketDate": "Filed Dec 15, 2026",
-      "docketUrl": "https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%7D",
+      "keyDocketOrBill": "Congress.gov Active Tracker",
+      "docketDate": "Tracked Dec 15, 2026",
+      "docketUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90bjhiOW8yVm1xVE54NWJDNlR0b0JTcnRZYVA1cjJCb01OeUR5bUlEajB5OFZ6cUpnQlpvN0JJb2V6bEdWNkUzWGx0SkxFNk8yTE5ZenNFcWlXMTYxSElXa0FpYXBlQ0s1ejl2UC0xUzhEd3IwTThQWEhDNFN0Zw?oc=5",
       "sources": [
         "Congress.gov",
         "Clerk.House.gov",
@@ -59,22 +59,6 @@
       ],
       "evidenceItems": [
         {
-          "kind": "Court Docket",
-          "title": "1:26-cv-08087: Clingman v. Healthie LLC",
-          "source": "CourtListener (District Court, E.D. New York)",
-          "date": "Dec 15, 2026",
-          "summary": "Nature of suit: Federal civil/FOIA docket. Assigned judge: See docket.",
-          "url": "https://www.courtlistener.com"
-        },
-        {
-          "kind": "Court Docket",
-          "title": "2:26-cv-09453: STEPHENSON v. SANOFI-AVENTIS U.S. LLC",
-          "source": "CourtListener (District Court, E.D. Pennsylvania)",
-          "date": "Dec 15, 2026",
-          "summary": "Nature of suit: 365 P.I.: Personal Inj. Prod. Liability. Assigned judge: Joel Harvey Slomsky.",
-          "url": "https://www.courtlistener.com"
-        },
-        {
           "kind": "Investigative & News",
           "title": "How Congress Can Stop Trump from Dismantling the Antitrust Division - BIG by Matt Stoller",
           "source": "BIG by Matt Stoller",
@@ -92,34 +76,22 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "House blocks Trump-backed legislation aiming to overhaul college sports - PBS",
-          "source": "PBS",
+          "title": "How to Investigate Trump\u2019s Antitrust Corruption - The American Prospect",
+          "source": "The American Prospect",
           "date": "Dec 15, 2026",
-          "summary": "House blocks Trump-backed legislation aiming to overhaul college sports PBS",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVVwUmw3TThKaFh5SUU3bVdtZkdhb3QwR1ZVMTN6MnhZb1RWZ1lDSmhBTDFKQTNVcTd2OW5hRWJVcHVFZ1NaN0pqd1pPODZfTnBfenpaX25Wallzb3BrNExnXzJZc0tYNThzZGlpX1FtTlJablo4aXpoM1NMeC1KTVFhVlVGWmJpTXU5MWZLb2ppNEdjRmtLRlBRYU0tdnZGbnBWNHFaOXNPMmhXRnc?oc=5"
+          "summary": "How to Investigate Trump\u2019s Antitrust Corruption The American Prospect",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeVRDUDA5TkFiaTcyTS11T3NaS0gtLTJyYjIxaTFWYXRSSXRvRlplTktaVEx2UEhhUGlZWjJZdklYR25tV0ZwdGttdVpxbUd6aGs1eWp6WGFQQm1ZS3AzeU5FTWdxNlpxYXRBM0tJZ1JuaDVGYmxfMThjbjM3cHZwbUNiMTk4UQ?oc=5"
         },
         {
           "kind": "Investigative & News",
-          "title": "Overtime for college sports bill as Rules Committee tees up return to floor - Roll Call",
-          "source": "Roll Call",
+          "title": "Ongoing antitrust lawsuit alleges Vanderbilt, 31 others colluded on early decision financial aid offers - The Vanderbilt Hustler",
+          "source": "The Vanderbilt Hustler",
           "date": "Dec 15, 2026",
-          "summary": "Overtime for college sports bill as Rules Committee tees up return to floor Roll Call",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObW5GckNHRWpDbnBrYU5PS3o4UXFiNnRPSW1hSV9jTUUyX0g0OEVZWnI3RUJIQUxITFlNODFMQmt3WHNKUUtGak9FVGxWc1FMdy1KN3RsZEpvUGhxMUNqSXBwdjgtYXNuWktSdHh3OFRLNDZ0b1hVbWVfTjBUVV9OV3BEdDdnUVloUGg2VFJYRGNlNDdERFRndkcyUXRMWWhfVUN5MF9TV29vZVloVGlwXw?oc=5"
+          "summary": "Ongoing antitrust lawsuit alleges Vanderbilt, 31 others colluded on early decision financial aid offers The Vanderbilt Hustler",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNckJVYU9rcEh3WS1YOVpOVHhyMEhuSU8xNjE4OU5jcDFldTRfVlRES3c2XzZVcjlvSU5kNHFUU0dTTTJxY0xSTlpEQUllVnFjbG9RRzJCWTdUTDV6cHpzb3o5c0tyNGZsN3FZSEhDYXJSckY4c3JrWk41aGw2NVM1MWtURmN6TlhEZWdjM2tEbFlhRnFwMC1wTFJYZ05kTG42R2dFUFVmMms0VTJGOVZSWUh6eXhsb3pzZ2tfRUxEMFBKZTJ3RV9YeUVreGdzbUhielZZNHBYZDRXckNQ?oc=5"
         }
       ],
       "sampleVotes": [
-        {
-          "member": "1:26-cv-08087: Clingman v. Healthie LLC",
-          "districtOrState": "CourtListener (District Court, E.D. New York)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 15, 2026"
-        },
-        {
-          "member": "2:26-cv-09453: STEPHENSON v. SANOFI-AVENTIS U.S. LLC",
-          "districtOrState": "CourtListener (District Court, E.D. Pennsylvania)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 15, 2026"
-        },
         {
           "member": "How Congress Can Stop Trump from Dismantling the Antitrust Division - BIG by",
           "districtOrState": "BIG by Matt Stoller",
@@ -129,6 +101,18 @@
         {
           "member": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats -",
           "districtOrState": "WSJ",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "How to Investigate Trump\u2019s Antitrust Corruption - The American Prospect",
+          "districtOrState": "The American Prospect",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Ongoing antitrust lawsuit alleges Vanderbilt, 31 others colluded on early de",
+          "districtOrState": "The Vanderbilt Hustler",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         }
@@ -143,15 +127,15 @@
       "congressAction": {
         "actor": "House Judiciary & Oversight",
         "date": "Dec 15, 2026",
-        "summary": "Committee & oversight tracking: Trump White House plots to run out clock on Democratic investigations, sources say - Reuters"
+        "summary": "Committee & oversight tracking: Federal prosecutors might soon get more time to pursue contracting corruption cases - Government Executive"
       },
       "frictionPoint": {
         "actor": "DOJ & Executive Privilege Resistance",
         "date": "Dec 14, 2026",
-        "summary": "Active litigation in DOE v. TRUMP (1:26-cv-04382, District Court, District of Columbia) testing executive compliance and disclosure."
+        "summary": "Active litigation in AMERICAN OVERSIGHT v. U.S. DEPARTMENT OF COMMERCE (1:26-cv-04366, District Court, District of Columbia) testing executive compliance and disclosure."
       },
       "realWorldImpact": "Sole-source federal contracts, donor-linked regulatory decisions, and ethics waivers face delayed public accountability.",
-      "keyDocketOrBill": "1:26-cv-04382 \u2022 DOE v. TRUMP",
+      "keyDocketOrBill": "1:26-cv-04366 \u2022 AMERICAN OVERSIGHT v. U.S. DEPARTM",
       "docketDate": "Filed Dec 14, 2026",
       "docketUrl": "https://oversightdemocrats.house.gov/news",
       "sources": [
@@ -176,27 +160,11 @@
       "evidenceItems": [
         {
           "kind": "Court Docket",
-          "title": "1:26-cv-04382: DOE v. TRUMP",
-          "source": "CourtListener (District Court, District of Columbia)",
-          "date": "Dec 14, 2026",
-          "summary": "Nature of suit: 899 Administrative Procedure Act/Review or Appeal of Agency Decision. Assigned judge: Unassigned.",
-          "url": "https://www.courtlistener.com"
-        },
-        {
-          "kind": "Court Docket",
           "title": "1:26-cv-04366: AMERICAN OVERSIGHT v. U.S. DEPARTMENT OF COMMERCE",
           "source": "CourtListener (District Court, District of Columbia)",
           "date": "Dec 14, 2026",
           "summary": "Nature of suit: 895 Freedom of Information Act. Assigned judge: See docket.",
           "url": "https://www.courtlistener.com"
-        },
-        {
-          "kind": "Investigative & News",
-          "title": "Trump White House plots to run out clock on Democratic investigations, sources say - Reuters",
-          "source": "Reuters",
-          "date": "Dec 15, 2026",
-          "summary": "Trump White House plots to run out clock on Democratic investigations, sources say Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFLQndIZW5taTdOVkRxSGR1SEhvVDAwLVdTSlRzLVBCMHJJNjc1cWFSemFxdTA3Yl9TZHBhM19mRG5ncWtiWlN3MWJCR0VtQUY0eUJES0p6RHBnTHVmRS14Y2J6NkVYdzltdHFUWTNmVzh6S3RsWkFQMWFsUXJHQjFaUVUzX1lCZGtNdXNwLXMwR3lsSVhEaXZCVlV0VlhEelZSbXI1cWFNWFhWZUlCRGJwU3o2TTFRZFF3OFNrWUk0WFQwWFRZ?oc=5"
         },
         {
           "kind": "Investigative & News",
@@ -216,20 +184,22 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Democrats in Congress want to investigate Trump. They could face legal roadblocks - Democracy Docket",
-          "source": "Democracy Docket",
+          "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows - CNBC",
+          "source": "CNBC",
           "date": "Dec 15, 2026",
-          "summary": "Democrats in Congress want to investigate Trump. They could face legal roadblocks Democracy Docket",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ0NwQ3ZPeUliTFlVTUZMdW5zWVM3R2cyQ0NVTGsyN0ZLaVFkdG5pUjh1U1UtZFhMcF8wQlBLbnU3d1l1WmtiNTNMUk83eExuc1prNjF6bG5qZ3ZReWtkQVFTTG1GeVhmb0J2cFo2RHRkWGVLUnVPUzRnM1BNdHF4VlRPdUlpZjIwbGFuYlJyNTdLMS1YaFlqQTVQLUF5R2t4MXp6N1Qtak52cmxTcGpSVk1uZ2hhRzdtb3NxLW83M054VTQ?oc=5"
+          "summary": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows CNBC",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPeVZjYmxKeF9PTGt5clJPQ2VfZ2NnSno5THUyQ0JMUmhnOV9NYlNGMDFNRWpKWTVpMXpsWnRtRkprQVdKX2Z6dnMwV05Wa2hRYlNkb21MUS01dVZHb2dQb3FmNXhoNmI2VWlMWTdzSzdZbkk3b2FBa1dudTJHZ9IBgwFBVV95cUxPQXN3SzNTZC1UMWVpQlIzSUwxQXdYOVNsOEVVak1sSHk2X00wbnNQc19URkZ4UTRsbUduS05VMWc0RjFWSzFkUDBXWkprVFlaUHlxU1d0ZEpVZ2ctMFhoRkpTT3JqZTZpdUE0eUZaaTE0LUhmUnpBN1JzUXN2QldCd2U3dw?oc=5"
+        },
+        {
+          "kind": "Investigative & News",
+          "title": "Judiciary\u2019s Raskin Floats Blocking Funds as Trump Oversight Tool - Bloomberg Law News",
+          "source": "Bloomberg Law News",
+          "date": "Dec 15, 2026",
+          "summary": "Judiciary\u2019s Raskin Floats Blocking Funds as Trump Oversight Tool Bloomberg Law News",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcDVBNDVqS3laTjNrS1RCNF83OVZKQWFKMm9LWWpRR2xSbXd3ZUs0cjhjd2lKS094bERaaGZzRVFvUGNWbTdiNTRWeEpxX3J2VnZLdjN4enVKbFhnLXBKaFZSYkdOTW5tOC1oZlZpMUxURlZ1U0Fzd0NIZjRlekl3LXJUaDdyai1vc25zd1lIY0Y2YkRiQktvNEswaFhka3oyV09FbFVRaVo4bGVCTFdTWVYzMlluM0E?oc=5"
         }
       ],
       "sampleVotes": [
-        {
-          "member": "1:26-cv-04382: DOE v. TRUMP",
-          "districtOrState": "CourtListener (District Court, District of Columbia)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 14, 2026"
-        },
         {
           "member": "1:26-cv-04366: AMERICAN OVERSIGHT v. U.S. DEPARTMENT OF COMMERCE",
           "districtOrState": "CourtListener (District Court, District of Columbia)",
@@ -237,14 +207,20 @@
           "voteDate": "Dec 14, 2026"
         },
         {
-          "member": "Trump White House plots to run out clock on Democratic investigations, sourc",
-          "districtOrState": "Reuters",
+          "member": "Federal prosecutors might soon get more time to pursue contracting corruptio",
+          "districtOrState": "Government Executive",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         },
         {
-          "member": "Federal prosecutors might soon get more time to pursue contracting corruptio",
-          "districtOrState": "Government Executive",
+          "member": "Trump Administration Plans Full-Spectrum Resistance of Congressional Oversig",
+          "districtOrState": "The American Prospect",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Voters more concerned about corruption in Trump admin. than anywhere else, C",
+          "districtOrState": "CNBC",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         }
@@ -263,13 +239,13 @@
       },
       "frictionPoint": {
         "actor": "HHS / CMS Administrative Delays",
-        "date": "Dec 11, 2026",
-        "summary": "Active litigation in Scranton Hospital Company, LLC v. Timeless Funding LLC (3:26-cv-03597, District Court, M.D. Pennsylvania) testing executive compliance and disclosure."
+        "date": "Dec 15, 2026",
+        "summary": "Latest development (Modern Healthcare): Congress passes Medicare physician pay fix, health extenders - Modern Healthcare"
       },
       "realWorldImpact": "Eligible patients face ongoing coverage redetermination hurdles and higher out-of-pocket prescription costs.",
-      "keyDocketOrBill": "3:26-cv-03597 \u2022 Scranton Hospital Company, LLC v. ",
-      "docketDate": "Filed Dec 11, 2026",
-      "docketUrl": "https://www.federalregister.gov/agencies/centers-for-medicare-medicaid-services",
+      "keyDocketOrBill": "HHS / CMS Federal Register",
+      "docketDate": "Tracked Dec 15, 2026",
+      "docketUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRWZUdkR6RkN3MTU0LTR4aTUxcldlcGYtaFNYb1hnWUtOTG82T3g4UXF4Q0FvQTN2cVF0T2dVa1Bzb1M4WnNrVU56dmF0OHVfOW9lQXpLazVpQmlEQXFWV0NWaURSUzctVm5ocnhaNzVnUnRwRkhFalBJN1RoY3lyZEpYVTh4YlVocVRVMzh6dXEyTnRINkViZVQ4TERodk5iZy0tTUl3dXN5WEI0SHlkR1laOUI5eHRsaEhFQWdaRHAzYzZPQjYteFczVzRadw?oc=5",
       "sources": [
         "Congress.gov",
         "CMS.gov"
@@ -285,22 +261,6 @@
         }
       ],
       "evidenceItems": [
-        {
-          "kind": "Court Docket",
-          "title": "3:26-cv-03597: Scranton Hospital Company, LLC v. Timeless Funding LLC",
-          "source": "CourtListener (District Court, M.D. Pennsylvania)",
-          "date": "Dec 11, 2026",
-          "summary": "Nature of suit: 470 Racketeer/Corrupt Organization. Assigned judge: James Martin Munley.",
-          "url": "https://www.courtlistener.com"
-        },
-        {
-          "kind": "Court Docket",
-          "title": "1:26-cv-04362: ZING HEALTH OF MICHIGAN, INC. v. DEPARTMENT OF HEALTH AND HUMAN SERVICES",
-          "source": "CourtListener (District Court, District of Columbia)",
-          "date": "Dec 11, 2026",
-          "summary": "Nature of suit: Federal civil/FOIA docket. Assigned judge: Richard J. Leon.",
-          "url": "https://www.courtlistener.com"
-        },
         {
           "kind": "Investigative & News",
           "title": "Democratic-controlled Congress to seek 'Medicare for All' bill after January, senators say - Reuters",
@@ -336,18 +296,6 @@
       ],
       "sampleVotes": [
         {
-          "member": "3:26-cv-03597: Scranton Hospital Company, LLC v. Timeless Funding LLC",
-          "districtOrState": "CourtListener (District Court, M.D. Pennsylvania)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 11, 2026"
-        },
-        {
-          "member": "1:26-cv-04362: ZING HEALTH OF MICHIGAN, INC. v. DEPARTMENT OF HEALTH AND HUM",
-          "districtOrState": "CourtListener (District Court, District of Columbia)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 11, 2026"
-        },
-        {
           "member": "Democratic-controlled Congress to seek 'Medicare for All' bill after January",
           "districtOrState": "Reuters",
           "vote": "Investigative & News",
@@ -356,6 +304,18 @@
         {
           "member": "Congress passes Medicare physician pay fix, health extenders - Modern Health",
           "districtOrState": "Modern Healthcare",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Congressional leaders release standalone health package; vote expected next ",
+          "districtOrState": "American Hospital Association",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Congress passes stopgap funding bill with \u2018skinny\u2019 health package. Here\u2019s wh",
+          "districtOrState": "STAT",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         }
@@ -375,12 +335,12 @@
       "frictionPoint": {
         "actor": "SCOTUS Shadow Docket & State Suits",
         "date": "Dec 15, 2026",
-        "summary": "Active litigation in Alyssa Nicole Rome and Mitchell Lee Rome (26-70518, United States Bankruptcy Court, W.D. Pennsylvania) testing executive compliance and disclosure."
+        "summary": "Latest development (Magnolia Tribune): Supreme Court redistricting effort reflects Mississippi\u2019s changing political realities - Magnolia Tribune"
       },
       "realWorldImpact": "Mail-ballot receipt windows and voter-roll challenge rules remain unsettled across key battleground states.",
-      "keyDocketOrBill": "26-70518 \u2022 Alyssa Nicole Rome and Mitchell Le",
-      "docketDate": "Filed Dec 15, 2026",
-      "docketUrl": "https://www.supremecourt.gov/docket/docket.aspx",
+      "keyDocketOrBill": "SupremeCourt.gov Emergency Docket",
+      "docketDate": "Tracked Dec 15, 2026",
+      "docketUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZThSVXRjNVZYZ0tYa0FTNmwtRVR0dFZHMFB0ZjhrYVBxSFMyNk1kakNrNFltSzZsZzFsMTZZdnJaSEFRbEZLQzIwWmxjb1dZU21QN3BiTi02X2tSMExndGVsclRydEVEUTZzWWVjOXl6bHhKTGtsalBnVGFFLXRERjNWX1dRNUhMVmFSYWRyNkNjUmdCb0pINThQYw?oc=5",
       "sources": [
         "Democracy Docket",
         "SupremeCourt.gov"
@@ -397,22 +357,6 @@
       ],
       "evidenceItems": [
         {
-          "kind": "Court Docket",
-          "title": "26-70518: Alyssa Nicole Rome and Mitchell Lee Rome",
-          "source": "CourtListener (United States Bankruptcy Court, W.D. Pennsylvania)",
-          "date": "Dec 15, 2026",
-          "summary": "Nature of suit: Federal civil/FOIA docket. Assigned judge: See docket.",
-          "url": "https://www.courtlistener.com"
-        },
-        {
-          "kind": "Court Docket",
-          "title": "1:26-cv-08087: Clingman v. Healthie LLC",
-          "source": "CourtListener (District Court, E.D. New York)",
-          "date": "Dec 15, 2026",
-          "summary": "Nature of suit: Federal civil/FOIA docket. Assigned judge: See docket.",
-          "url": "https://www.courtlistener.com"
-        },
-        {
           "kind": "Investigative & News",
           "title": "The Fight to Protect the National Voter Registration Act at the U.S. Supreme Court - Campaign Legal Center",
           "source": "Campaign Legal Center",
@@ -422,11 +366,11 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Mississippi Lawmakers Redraw State Supreme Court Districts - Brennan Center for Justice",
-          "source": "Brennan Center for Justice",
+          "title": "Supreme Court redistricting effort reflects Mississippi\u2019s changing political realities - Magnolia Tribune",
+          "source": "Magnolia Tribune",
           "date": "Dec 15, 2026",
-          "summary": "Mississippi Lawmakers Redraw State Supreme Court Districts Brennan Center for Justice",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSnlESndmei00bGZwaGpwNXFyZTRaOHh2a3hZZ2diaGNIRGwta2pfc3pLamNERnVzcERtVTJYWDViVWM3NklhUXByZ3FleVJuZE5qZk5nQjJWbi03dG94TkdLSG1YeVdSWFNqaVd3N3JwQ0V4ZmVNT3A4OWNzTEZoYUpzVnFjdVJhR19ZQzN5eFdXOWFnd0FVWlR6Uk01QnBhU3Nfamhzd3lRRm4tS3lfSW9OS0Y?oc=5"
+          "summary": "Supreme Court redistricting effort reflects Mississippi\u2019s changing political realities Magnolia Tribune",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGFmYllnWjBmQl85SWRjTGxKTTFhTGZrMjdzZmlUMDBLTUg3Q1laUjRac2dyeHd1SGZVRGprWnhhdnlMX3dCOFJzZU5SdjdhaF91emUxcnkxcWtjMkR5NEpVbGk0QVJLTWRpZDVnMnRpYlkzZjRaTGRzOV9zOXdTSlhhc01nNHlaREg1dXNtTXE0ajVPTC1QVmhvTklULVprX3Q4RjZtNFFOdndmVWh0alRRR0VuT1BaUlA0amRJQUJuMm8?oc=5"
         },
         {
           "kind": "Investigative & News",
@@ -438,26 +382,14 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Supreme Court redistricting effort reflects Mississippi\u2019s changing political realities - Magnolia Tribune",
-          "source": "Magnolia Tribune",
+          "title": "Did voting rights losses mobilize voters? - Niskanen Center",
+          "source": "Niskanen Center",
           "date": "Dec 15, 2026",
-          "summary": "Supreme Court redistricting effort reflects Mississippi\u2019s changing political realities Magnolia Tribune",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGFmYllnWjBmQl85SWRjTGxKTTFhTGZrMjdzZmlUMDBLTUg3Q1laUjRac2dyeHd1SGZVRGprWnhhdnlMX3dCOFJzZU5SdjdhaF91emUxcnkxcWtjMkR5NEpVbGk0QVJLTWRpZDVnMnRpYlkzZjRaTGRzOV9zOXdTSlhhc01nNHlaREg1dXNtTXE0ajVPTC1QVmhvTklULVprX3Q4RjZtNFFOdndmVWh0alRRR0VuT1BaUlA0amRJQUJuMm8?oc=5"
+          "summary": "Did voting rights losses mobilize voters? Niskanen Center",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnOFFhLXVrbFk2am94d2JVbFNuX0ZuU3pldEFkS0Z6ekhwazhQeFVQbDY2LU9kbENzZnZwZ2xPeEU2UW1CR1g1b0tGQzF1MTZQTnZYYmlnNnhHUkRaMXRuZVdGRkJ3OWtMTkZ6RVNnUUNoR1dWaXlyN3Rrc2E?oc=5"
         }
       ],
       "sampleVotes": [
-        {
-          "member": "26-70518: Alyssa Nicole Rome and Mitchell Lee Rome",
-          "districtOrState": "CourtListener (United States Bankruptcy Court, W.D. Pennsylvania)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 15, 2026"
-        },
-        {
-          "member": "1:26-cv-08087: Clingman v. Healthie LLC",
-          "districtOrState": "CourtListener (District Court, E.D. New York)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 15, 2026"
-        },
         {
           "member": "The Fight to Protect the National Voter Registration Act at the U.S. Supreme",
           "districtOrState": "Campaign Legal Center",
@@ -465,8 +397,20 @@
           "voteDate": "Dec 15, 2026"
         },
         {
-          "member": "Mississippi Lawmakers Redraw State Supreme Court Districts - Brennan Center ",
-          "districtOrState": "Brennan Center for Justice",
+          "member": "Supreme Court redistricting effort reflects Mississippi\u2019s changing political",
+          "districtOrState": "Magnolia Tribune",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Padilla, Voting Rights Groups Sound Alarm on Republican Voter Suppression Ef",
+          "districtOrState": "Senator Alex Padilla (.gov)",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Did voting rights losses mobilize voters? - Niskanen Center",
+          "districtOrState": "Niskanen Center",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         }
@@ -480,16 +424,16 @@
       "statusCategory": "injunction",
       "congressAction": {
         "actor": "House Appropriations & Oversight",
-        "date": "Feb 12, 2021",
-        "summary": "S 309: Read twice and referred to the Committee on the Judiciary."
+        "date": "Dec 15, 2026",
+        "summary": "Committee & oversight tracking: Judge Again Orders Trump Administration to Remove Immigration Enforcement Rules From FEMA Grants - U.S. News & World Report"
       },
       "frictionPoint": {
         "actor": "DHS Directives & Circuit Appeals",
         "date": "Dec 15, 2026",
-        "summary": "Active litigation in Martinez Ramirez v. MULLIN, Secretary of U.S. Department of Homeland Security (1:26-cv-03436, District Court, W.D. Texas) testing executive compliance and disclosure."
+        "summary": "Active litigation in P. v. U.S. Department of Homeland Security (DHS) (1:26-cv-04127, District Court, E.D. Virginia) testing executive compliance and disclosure."
       },
       "realWorldImpact": "Mixed-status families and asylum applicants face rapid enforcement shifts pending federal appellate rulings.",
-      "keyDocketOrBill": "1:26-cv-03436 \u2022 Martinez Ramirez v. MULLIN, Secret",
+      "keyDocketOrBill": "1:26-cv-04127 \u2022 P. v. U.S. Department of Homeland ",
       "docketDate": "Filed Dec 15, 2026",
       "docketUrl": "https://www.courtlistener.com/?q=%22Immigration+and+Customs+Enforcement%22&type=d&order_by=dateFiled+desc",
       "sources": [
@@ -508,12 +452,12 @@
       ],
       "evidenceItems": [
         {
-          "kind": "Legislation",
-          "title": "S 309 \u2014 Smarter Pretrial Detention for Drug Charges Act of 2021",
-          "source": "Congress.gov",
-          "date": "Feb 12, 2021",
-          "summary": "Read twice and referred to the Committee on the Judiciary.",
-          "url": "https://www.congress.gov/bill/117th-congress/senate-bill/309"
+          "kind": "Court Docket",
+          "title": "1:26-cv-04127: P. v. U.S. Department of Homeland Security (DHS)",
+          "source": "CourtListener (District Court, E.D. Virginia)",
+          "date": "Dec 15, 2026",
+          "summary": "Nature of suit: Federal civil/FOIA docket. Assigned judge: See docket.",
+          "url": "https://www.courtlistener.com"
         },
         {
           "kind": "Court Docket",
@@ -522,22 +466,6 @@
           "date": "Dec 15, 2026",
           "summary": "Nature of suit: Federal civil/FOIA docket. Assigned judge: See docket.",
           "url": "https://www.courtlistener.com"
-        },
-        {
-          "kind": "Court Docket",
-          "title": "5:26-cv-07621: Valdes Hidalgo v. U.S. Department of Homeland Security",
-          "source": "CourtListener (District Court, W.D. Texas)",
-          "date": "Dec 15, 2026",
-          "summary": "Nature of suit: Federal civil/FOIA docket. Assigned judge: See docket.",
-          "url": "https://www.courtlistener.com"
-        },
-        {
-          "kind": "Investigative & News",
-          "title": "Social Media Users Ask for Emergency Relief from Retaliatory Federal Investigation - American Civil Liberties Union",
-          "source": "American Civil Liberties Union",
-          "date": "Dec 15, 2026",
-          "summary": "Social Media Users Ask for Emergency Relief from Retaliatory Federal Investigation American Civil Liberties Union",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWo3SXpOV2tVMk14V193MjAzQ0lhRVNkUXpJRHAtLXNnSDRWNHB4SEx6eFhOX2lzdFhQcjZTSjRqbXREQXNsMi01aTR5RlFwcWQwd0JJUkZibG1QemZGbC1VSXZ1WTR3VzZTTnpZdEFkdEtYN3VwaVNGQzc0QllJRVFFbUJCaXN4c3IyTzMyOWJQXzhHN0NaUlJ5TS1oSDE4ZGxib2k3WGlwLWFXaXI4Vk00dWt3SUVJMnc?oc=5"
         },
         {
           "kind": "Investigative & News",
@@ -549,6 +477,14 @@
         },
         {
           "kind": "Investigative & News",
+          "title": "California can't enforce mask ban on ICE agents after federal ruling. What to know - Sacramento Bee",
+          "source": "Sacramento Bee",
+          "date": "Dec 15, 2026",
+          "summary": "California can't enforce mask ban on ICE agents after federal ruling. What to know Sacramento Bee",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04aU1GS2ZBUDAwY0FDZUQwSVp1bUtKdUQ4dVVYTERzWm1QZDZWdWh1TW9ITm1xTkdSeEx4SUhselY1QmJkbnlkcmE1OGhmUG5RcXY5MjFfS2JuNWhYQ0RJdWtlMUI0ZmFWbllWdQ?oc=5"
+        },
+        {
+          "kind": "Investigative & News",
           "title": "Ruling could prompt release of ICE detainee records - Plymouth Independent",
           "source": "Plymouth Independent",
           "date": "Dec 15, 2026",
@@ -557,19 +493,19 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "California can't enforce mask ban on ICE agents after federal ruling. What to know - Sacramento Bee",
-          "source": "Sacramento Bee",
+          "title": "ICE Habeas Ruling Frees Bucks County Man, Flags Inaccurate Filings - immigration-analytics.com",
+          "source": "immigration-analytics.com",
           "date": "Dec 15, 2026",
-          "summary": "California can't enforce mask ban on ICE agents after federal ruling. What to know Sacramento Bee",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04aU1GS2ZBUDAwY0FDZUQwSVp1bUtKdUQ4dVVYTERzWm1QZDZWdWh1TW9ITm1xTkdSeEx4SUhselY1QmJkbnlkcmE1OGhmUG5RcXY5MjFfS2JuNWhYQ0RJdWtlMUI0ZmFWbllWdQ?oc=5"
+          "summary": "ICE Habeas Ruling Frees Bucks County Man, Flags Inaccurate Filings immigration-analytics.com",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb2JQaEwtWjZEUlZRV2FGQ0RYSE16SWltamFJLW5MaF9uWHRveWk2R3lsd2F2NlhuVXUtUnF4TVBHSHJTOVJrSTU3VTZJMktKeXRGRmZwSE5pVDBOcDQ1bHZrMk9DRXhzN3IzaVBDWmJwYkNFN0JrVWtSdncwR01JZjBfMF8tTXJaMV90ZUtNc2FRdw?oc=5"
         }
       ],
       "sampleVotes": [
         {
-          "member": "S 309 \u2014 Smarter Pretrial Detention for Drug Charges Act of 2021",
-          "districtOrState": "Congress.gov",
-          "vote": "Legislation",
-          "voteDate": "Feb 12, 2021"
+          "member": "1:26-cv-04127: P. v. U.S. Department of Homeland Security (DHS)",
+          "districtOrState": "CourtListener (District Court, E.D. Virginia)",
+          "vote": "Court Docket",
+          "voteDate": "Dec 15, 2026"
         },
         {
           "member": "1:26-cv-03436: Martinez Ramirez v. MULLIN, Secretary of U.S. Department of H",
@@ -578,14 +514,14 @@
           "voteDate": "Dec 15, 2026"
         },
         {
-          "member": "5:26-cv-07621: Valdes Hidalgo v. U.S. Department of Homeland Security",
-          "districtOrState": "CourtListener (District Court, W.D. Texas)",
-          "vote": "Court Docket",
+          "member": "Judge Again Orders Trump Administration to Remove Immigration Enforcement Ru",
+          "districtOrState": "U.S. News & World Report",
+          "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         },
         {
-          "member": "Social Media Users Ask for Emergency Relief from Retaliatory Federal Investi",
-          "districtOrState": "American Civil Liberties Union",
+          "member": "California can't enforce mask ban on ICE agents after federal ruling. What t",
+          "districtOrState": "Sacramento Bee",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         }
@@ -604,13 +540,13 @@
       },
       "frictionPoint": {
         "actor": "FERC & Executive Preemption Order",
-        "date": "Dec 14, 2026",
-        "summary": "Active litigation in SMELKINSON v. CORCORAN GROUP LLC (5:26-cv-00346, District Court, N.D. Florida) testing executive compliance and disclosure."
+        "date": "Dec 15, 2026",
+        "summary": "Latest development (WBUR): How will Congress regulate data centers? - WBUR"
       },
       "realWorldImpact": "Residential ratepayers in high-growth data-center corridors face rising utility transmission surcharges.",
-      "keyDocketOrBill": "5:26-cv-00346 \u2022 SMELKINSON v. CORCORAN GROUP LLC",
-      "docketDate": "Filed Dec 14, 2026",
-      "docketUrl": "https://www.ferc.gov/news-events/news",
+      "keyDocketOrBill": "FERC & Congress.gov Tracker",
+      "docketDate": "Tracked Dec 15, 2026",
+      "docketUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2dkZ2FkbmhfbkFGRnh5bzhHd250QnVhb2tHeUVTLURpS3JnVnNQZG45MFFnQmdUelczemZSNDU3eG1najRVeUpnbHB4NkxuU1VndlladGtEdzRVbjM0MnNiYTktNTZzYWdENnduRXd6cm5hMnl1UXVza21MVVFIMWxYcEdld2R5bkJ1aWhB?oc=5",
       "sources": [
         "Congress.gov",
         "FERC.gov"
@@ -626,22 +562,6 @@
         }
       ],
       "evidenceItems": [
-        {
-          "kind": "Court Docket",
-          "title": "5:26-cv-00346: SMELKINSON v. CORCORAN GROUP LLC",
-          "source": "CourtListener (District Court, N.D. Florida)",
-          "date": "Dec 14, 2026",
-          "summary": "Nature of suit: 485 Telephone Consumer Protection Act (TCPA). Assigned judge: Mark Eaton Walker.",
-          "url": "https://www.courtlistener.com"
-        },
-        {
-          "kind": "Court Docket",
-          "title": "1:26-cv-10941: Emmerich Newspapers, Inc. v. Microsoft Corporation",
-          "source": "CourtListener (District Court, S.D. New York)",
-          "date": "Dec 11, 2026",
-          "summary": "Nature of suit: 820 Copyright. Assigned judge: Sidney H. Stein.",
-          "url": "https://www.courtlistener.com"
-        },
         {
           "kind": "Investigative & News",
           "title": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns - Inside Climate News",
@@ -677,18 +597,6 @@
       ],
       "sampleVotes": [
         {
-          "member": "5:26-cv-00346: SMELKINSON v. CORCORAN GROUP LLC",
-          "districtOrState": "CourtListener (District Court, N.D. Florida)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 14, 2026"
-        },
-        {
-          "member": "1:26-cv-10941: Emmerich Newspapers, Inc. v. Microsoft Corporation",
-          "districtOrState": "CourtListener (District Court, S.D. New York)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 11, 2026"
-        },
-        {
           "member": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, C",
           "districtOrState": "Inside Climate News",
           "vote": "Investigative & News",
@@ -697,6 +605,18 @@
         {
           "member": "How will Congress regulate data centers? - WBUR",
           "districtOrState": "WBUR",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Osage Nation Congress approves moratorium on data centers - Tulsa Flyer",
+          "districtOrState": "Tulsa Flyer",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Texas data centers could triple state electric grid demand and take up land ",
+          "districtOrState": "CNBC",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         }
@@ -710,18 +630,18 @@
       "statusCategory": "injunction",
       "congressAction": {
         "actor": "Congress & House Oversight",
-        "date": "Feb 25, 2022",
-        "summary": "HR 6850: Referred to the House Committee on Education and Labor."
+        "date": "Dec 15, 2026",
+        "summary": "Committee & oversight tracking: Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation - Politico"
       },
       "frictionPoint": {
         "actor": "DOJ Redaction Stays & FOIA Litigation",
-        "date": "Dec 4, 2026",
-        "summary": "Active litigation in USAID ALUMNI ASSOCIATION v. U.S. AGENCY FOR INTERNATIONAL DEVELOPMENT (1:26-cv-04286, District Court, District of Columbia) testing executive compliance and disclosure."
+        "date": "Dec 15, 2026",
+        "summary": "Latest development (The New York Times): \u2018Jeffreyland\u2019: How Epstein Built a Web of Elite Men and Women He Exploited - The New York Times"
       },
       "realWorldImpact": "Survivors and the public await release of roughly 2 million withheld pages, unredacted co-conspirator records, and financial ledgers.",
-      "keyDocketOrBill": "1:26-cv-04286 \u2022 USAID ALUMNI ASSOCIATION v. U.S. A",
-      "docketDate": "Filed Dec 4, 2026",
-      "docketUrl": "https://www.justice.gov/epstein",
+      "keyDocketOrBill": "Justice.gov/epstein & EFTA II",
+      "docketDate": "Tracked Dec 15, 2026",
+      "docketUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1lIRXloZTNIaFNURHhyc2xCbncycHRCSVZFWlRDaVBmOVVXS2RfdlJRMWpiWTRmUG95amtVT1hMMFJpSE80RjZmbl92VVFPRnhJaElQWmxXNmQ0eFFLZXlkdlgxU2ZNc0RMNFBjR1FubWh1TlJOTnl5elhYd2tsTmVyVFlwdTFqTmIzamR6aHRkSFhNWkVOcXRndw?oc=5",
       "sources": [
         "DOJ Epstein Library",
         "CourtListener RECAP",
@@ -742,30 +662,6 @@
         }
       ],
       "evidenceItems": [
-        {
-          "kind": "Legislation",
-          "title": "HR 6850 \u2014 Salary Transparency Act",
-          "source": "Congress.gov",
-          "date": "Feb 25, 2022",
-          "summary": "Referred to the House Committee on Education and Labor.",
-          "url": "https://www.congress.gov/bill/117th-congress/house-bill/6850"
-        },
-        {
-          "kind": "Court Docket",
-          "title": "1:26-cv-04286: USAID ALUMNI ASSOCIATION v. U.S. AGENCY FOR INTERNATIONAL DEVELOPMENT",
-          "source": "CourtListener (District Court, District of Columbia)",
-          "date": "Dec 4, 2026",
-          "summary": "Nature of suit: 899 Administrative Procedure Act/Review or Appeal of Agency Decision. Assigned judge: Amit Priyavadan Mehta.",
-          "url": "https://www.courtlistener.com"
-        },
-        {
-          "kind": "Court Docket",
-          "title": "6:26-cv-02687: Seoane v. Trump",
-          "source": "CourtListener (District Court, M.D. Florida)",
-          "date": "Dec 3, 2026",
-          "summary": "Nature of suit: 555 Prisoner Civil Rights (Prison Condition). Assigned judge: Julie Sneed.",
-          "url": "https://www.courtlistener.com"
-        },
         {
           "kind": "Investigative & News",
           "title": "Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation - Politico",
@@ -801,26 +697,26 @@
       ],
       "sampleVotes": [
         {
-          "member": "HR 6850 \u2014 Salary Transparency Act",
-          "districtOrState": "Congress.gov",
-          "vote": "Legislation",
-          "voteDate": "Feb 25, 2022"
-        },
-        {
-          "member": "1:26-cv-04286: USAID ALUMNI ASSOCIATION v. U.S. AGENCY FOR INTERNATIONAL DEV",
-          "districtOrState": "CourtListener (District Court, District of Columbia)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 4, 2026"
-        },
-        {
-          "member": "6:26-cv-02687: Seoane v. Trump",
-          "districtOrState": "CourtListener (District Court, M.D. Florida)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 3, 2026"
-        },
-        {
           "member": "Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation ",
           "districtOrState": "Politico",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "\u2018Jeffreyland\u2019: How Epstein Built a Web of Elite Men and Women He Exploited -",
+          "districtOrState": "The New York Times",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Greene suggests Trump is withholding signature on Epstein bill to protect \u2018f",
+          "districtOrState": "The Hill",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "These Documents Are Missing From the Epstein Files - The New York Times",
+          "districtOrState": "The New York Times",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         }
