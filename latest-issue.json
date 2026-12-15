@@ -1,12 +1,12 @@
 {
-  "editionNumber": 5,
+  "editionNumber": 6,
   "publishDate": "December 15, 2026",
   "headline": "Weekly Oversight, Court Dockets & Transparency Briefing",
-  "editorialSummary": "Automated Sunday synthesis of congressional legislation, administration ethics inquiries, Epstein document disclosures, and federal court rulings.",
+  "editorialSummary": "High-signal Sunday synthesis of landmark legislation, executive bottlenecks, and real-world household impact.",
   "topMetrics": [
     {
-      "label": "Bills & Trackers",
-      "value": "7"
+      "label": "Key Bills & Laws",
+      "value": "15"
     },
     {
       "label": "Active Injunctions",
@@ -26,21 +26,31 @@
       "statusCategory": "blocked",
       "congressAction": {
         "actor": "House Oversight & Commerce",
-        "date": "Dec 15, 2026",
-        "summary": "Committee & oversight tracking: How Congress Can Stop Trump from Dismantling the Antitrust Division - BIG by Matt Stoller"
+        "date": "Mar 27, 2025",
+        "summary": "House & Senate bills target hidden junk fees and grocery/retail price gouging."
       },
       "frictionPoint": {
         "actor": "OMB & Executive Veto Threat",
         "date": "Dec 15, 2026",
-        "summary": "Latest development (The American Prospect): How to Investigate Trump\u2019s Antitrust Corruption - The American Prospect"
+        "summary": "Committee leadership holds and veto threats block floor votes and FTC enforcement rules. Active docket: Clingman v. Healthie LLC (1:26-cv-08087)."
       },
-      "realWorldImpact": "Households remain exposed to elevated corporate surcharges and concentrated consumer pricing. This week: How Congress Can Stop Trump from Dismantling the Antitrust Division.",
-      "keyDocketOrBill": "Congress.gov Active Tracker",
-      "docketDate": "Tracked Dec 15, 2026",
-      "docketUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90bjhiOW8yVm1xVE54NWJDNlR0b0JTcnRZYVA1cjJCb01OeUR5bUlEajB5OFZ6cUpnQlpvN0JJb2V6bEdWNkUzWGx0SkxFNk8yTE5ZenNFcWlXMTYxSElXa0FpYXBlQ0s1ejl2UC0xUzhEd3IwTThQWEhDNFN0Zw?oc=5",
+      "realWorldImpact": "Families continue paying hidden checkout surcharges and inflated consolidated retail prices. Latest signal: How Congress Can Stop Trump from Dismantling the Antitrust Division.",
+      "keyDocketOrBill": "119th Congress Antitrust & Fee Track",
+      "docketDate": "Updated Mar 27, 2025",
+      "docketUrl": "https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%2C%22search%22%3A%22Junk%20Fee%22%7D",
+      "foundationalBills": [
+        {
+          "billNumber": "H.R. 2463 / S. 1043",
+          "shortTitle": "Junk Fee Prevention & Price Transparency Measures",
+          "voteSummary": "Introduced in 119th Congress \u2022 Awaiting Committee Markup",
+          "punchline": "Bans hidden mandatory resort, ticketing, and service fees while requiring all-in upfront pricing.",
+          "latestOfficialAction": "Referred to the House Committee on Ways and Means.",
+          "actionDate": "Mar 27, 2025",
+          "url": "https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%2C%22search%22%3A%22Junk%20Fee%22%7D"
+        }
+      ],
       "sources": [
         "Congress.gov",
-        "Clerk.House.gov",
         "FTC.gov"
       ],
       "sourceLinks": [
@@ -49,18 +59,30 @@
           "url": "https://www.congress.gov"
         },
         {
-          "label": "Clerk.House.gov",
-          "url": "https://clerk.house.gov/Votes"
-        },
-        {
           "label": "FTC.gov",
           "url": "https://www.ftc.gov/news-events/news/press-releases"
         }
       ],
       "evidenceItems": [
         {
+          "kind": "Foundational Bill",
+          "title": "H.R. 2463 / S. 1043",
+          "source": "Introduced in 119th Congress \u2022 Awaiting Committee Markup",
+          "date": "Mar 27, 2025",
+          "summary": "Bans hidden mandatory resort, ticketing, and service fees while requiring all-in upfront pricing.",
+          "url": "https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%2C%22search%22%3A%22Junk%20Fee%22%7D"
+        },
+        {
+          "kind": "Court Docket",
+          "title": "1:26-cv-08087: Clingman v. Healthie LLC",
+          "source": "CourtListener (District Court, E.D. New York)",
+          "date": "Dec 15, 2026",
+          "summary": "Nature of suit: 485 Telephone Consumer Protection Act (TCPA).",
+          "url": "https://www.courtlistener.com"
+        },
+        {
           "kind": "Investigative & News",
-          "title": "How Congress Can Stop Trump from Dismantling the Antitrust Division - BIG by Matt Stoller",
+          "title": "How Congress Can Stop Trump from Dismantling the Antitrust Division",
           "source": "BIG by Matt Stoller",
           "date": "Dec 15, 2026",
           "summary": "How Congress Can Stop Trump from Dismantling the Antitrust Division BIG by Matt Stoller",
@@ -68,15 +90,7 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "How to Investigate Trump\u2019s Antitrust Corruption - The American Prospect",
-          "source": "The American Prospect",
-          "date": "Dec 15, 2026",
-          "summary": "How to Investigate Trump\u2019s Antitrust Corruption The American Prospect",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeVRDUDA5TkFiaTcyTS11T3NaS0gtLTJyYjIxaTFWYXRSSXRvRlplTktaVEx2UEhhUGlZWjJZdklYR25tV0ZwdGttdVpxbUd6aGs1eWp6WGFQQm1ZS3AzeU5FTWdxNlpxYXRBM0tJZ1JuaDVGYmxfMThjbjM3cHZwbUNiMTk4UQ?oc=5"
-        },
-        {
-          "kind": "Investigative & News",
-          "title": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats - WSJ",
+          "title": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
           "source": "WSJ",
           "date": "Dec 15, 2026",
           "summary": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats WSJ",
@@ -84,43 +98,43 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Democrats Take Aim at MLB Owners With Letter, Antitrust Threat During Lockout - Dodgers Nation",
-          "source": "Dodgers Nation",
+          "title": "Article | Blumenthal demands antitrust investigation after Google pushes AI on schools",
+          "source": "POLITICO Pro",
           "date": "Dec 15, 2026",
-          "summary": "Democrats Take Aim at MLB Owners With Letter, Antitrust Threat During Lockout Dodgers Nation",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNlVtemJwVDFwcE5OMGFvWDduQzVrZkZDcjg1S0dYSm9fSnF3NVg1VmF3UVpmcWRaaElydVF4YzJJeGpqQmJ6NXpLbmhMSGt0Um1OR3piRGloeVpnem1mTkUyaXZTN0dJaWhEVnNkWi0wbE5hejVqRnREWmZwR2Z4YzdSa2tJaEQ3UXFlS19PRlgwTVRSdld6NldfLWU4MFNPb0FJRzU1MkFPYXR5VEd3ZWdkQnI?oc=5"
+          "summary": "Article | Blumenthal demands antitrust investigation after Google pushes AI on schools POLITICO Pro",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZXpkaldRLXpXYTBIZ282c1lnTmxnTTM2WUVrcG11U05mZVc2cG9aNkxaeWIzSEdyZEJXVzBkZ3RoQWRpdVBKcDJuLXBOcV9SeUtlZVB1M2hHX2FXbmdRZklXejQxeEsxUWJOV1FhVl83UlVUcE9uOGxjc2tDX2JxTWNDbkNtcVd0NFI5bVJHV2xzQVItYWZHejJkZ21kbXBmZXhGREthZTdJWWJaQkRqaWhyRUZYenUyamZZbzlvYXFaN1RnYVRNbnZOVmlLMF9CZ2c?oc=5"
         },
         {
           "kind": "Investigative & News",
-          "title": "Ongoing antitrust lawsuit alleges Vanderbilt, 31 others colluded on early decision financial aid offers - The Vanderbilt Hustler",
-          "source": "The Vanderbilt Hustler",
+          "title": "How to Investigate Trump\u2019s Antitrust Corruption",
+          "source": "The American Prospect",
           "date": "Dec 15, 2026",
-          "summary": "Ongoing antitrust lawsuit alleges Vanderbilt, 31 others colluded on early decision financial aid offers The Vanderbilt Hustler",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNckJVYU9rcEh3WS1YOVpOVHhyMEhuSU8xNjE4OU5jcDFldTRfVlRES3c2XzZVcjlvSU5kNHFUU0dTTTJxY0xSTlpEQUllVnFjbG9RRzJCWTdUTDV6cHpzb3o5c0tyNGZsN3FZSEhDYXJSckY4c3JrWk41aGw2NVM1MWtURmN6TlhEZWdjM2tEbFlhRnFwMC1wTFJYZ05kTG42R2dFUFVmMms0VTJGOVZSWUh6eXhsb3pzZ2tfRUxEMFBKZTJ3RV9YeUVreGdzbUhielZZNHBYZDRXckNQ?oc=5"
+          "summary": "How to Investigate Trump\u2019s Antitrust Corruption The American Prospect",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeVRDUDA5TkFiaTcyTS11T3NaS0gtLTJyYjIxaTFWYXRSSXRvRlplTktaVEx2UEhhUGlZWjJZdklYR25tV0ZwdGttdVpxbUd6aGs1eWp6WGFQQm1ZS3AzeU5FTWdxNlpxYXRBM0tJZ1JuaDVGYmxfMThjbjM3cHZwbUNiMTk4UQ?oc=5"
         }
       ],
       "sampleVotes": [
         {
-          "member": "How Congress Can Stop Trump from Dismantling the Antitrust Division - BIG by",
+          "member": "H.R. 2463 / S. 1043",
+          "districtOrState": "Introduced in 119th Congress \u2022 Awaiting Committee Markup",
+          "vote": "Foundational Bill",
+          "voteDate": "Mar 27, 2025"
+        },
+        {
+          "member": "1:26-cv-08087: Clingman v. Healthie LLC",
+          "districtOrState": "CourtListener (District Court, E.D. New York)",
+          "vote": "Court Docket",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "How Congress Can Stop Trump from Dismantling the Antitrust Division",
           "districtOrState": "BIG by Matt Stoller",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         },
         {
-          "member": "How to Investigate Trump\u2019s Antitrust Corruption - The American Prospect",
-          "districtOrState": "The American Prospect",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
-        },
-        {
-          "member": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats -",
+          "member": "Exclusive | DoorDash Merger Attracts Scrutiny From Congressional Democrats",
           "districtOrState": "WSJ",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
-        },
-        {
-          "member": "Democrats Take Aim at MLB Owners With Letter, Antitrust Threat During Lockou",
-          "districtOrState": "Dodgers Nation",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         }
@@ -130,12 +144,12 @@
         "stageLabel": "Stalled in Committee / Veto Threat",
         "activityBars": [
           {
-            "category": "Bills & Rules",
+            "category": "Bills & Laws",
             "count": 1
           },
           {
             "category": "Court Dockets",
-            "count": 0
+            "count": 1
           },
           {
             "category": "Press & Oversight",
@@ -144,19 +158,19 @@
         ],
         "statTiles": [
           {
-            "value": "119th",
-            "label": "Congress Track"
+            "value": "1",
+            "label": "Key Bills"
           },
           {
-            "value": "Active",
-            "label": "Agency Review"
+            "value": "1",
+            "label": "Court Dockets"
           },
           {
             "value": "5",
-            "label": "7-Day Reports"
+            "label": "7-Day Signals"
           }
         ],
-        "bottomLine": "Households remain exposed to elevated corporate surcharges and concentrated consumer pricing. This week: How Congress Can Stop Trump from Dismantling the Antitrust Division."
+        "bottomLine": "Families continue paying hidden checkout surcharges and inflated consolidated retail prices."
       }
     },
     {
@@ -167,22 +181,32 @@
       "statusCategory": "subpoena",
       "congressAction": {
         "actor": "House Judiciary & Oversight",
-        "date": "Dec 15, 2026",
-        "summary": "Committee & oversight tracking: Federal prosecutors might soon get more time to pursue contracting corruption cases - Government Executive"
+        "date": "Jul 4, 2025",
+        "summary": "Oversight committees issued subpoenas probing no-bid contracts, donor waivers, and emoluments."
       },
       "frictionPoint": {
         "actor": "DOJ & Executive Privilege Resistance",
         "date": "Dec 14, 2026",
-        "summary": "Active litigation in AMERICAN OVERSIGHT v. U.S. DEPARTMENT OF COMMERCE (1:26-cv-04366, District Court, District of Columbia) testing executive compliance and disclosure."
+        "summary": "DOJ and OMB assert executive privilege and slow-walk FOIA document productions. Active docket: AMERICAN OVERSIGHT v. U.S. DEPARTMENT OF COMMERCE (1:26-cv-04366)."
       },
-      "realWorldImpact": "Sole-source federal contracts, donor-linked regulatory decisions, and ethics waivers face delayed public accountability. This week: Federal prosecutors might soon get more time to pursue contracting corruption cases.",
-      "keyDocketOrBill": "1:26-cv-04366 \u2022 AMERICAN OVERSIGHT v. U.S. DEPARTM",
-      "docketDate": "Filed Dec 14, 2026",
+      "realWorldImpact": "Taxpayer contract awards and donor-linked regulatory favors remain shielded from public audit. Latest signal: Federal prosecutors might soon get more time to pursue contracting corruption cases.",
+      "keyDocketOrBill": "House Oversight & FOIA Dockets",
+      "docketDate": "Updated Jul 4, 2025",
       "docketUrl": "https://oversightdemocrats.house.gov/news",
+      "foundationalBills": [
+        {
+          "billNumber": "Executive Ethics & Inspector General Protections",
+          "shortTitle": "Executive Ethics & Inspector General Protections",
+          "voteSummary": "Oversight Subpoenas & Federal FOIA Enforcement",
+          "punchline": "Requires public disclosure of White House ethics waivers, foreign payments, and IG removal justifications.",
+          "latestOfficialAction": "Became Public Law No: 119-21.",
+          "actionDate": "Jul 4, 2025",
+          "url": "https://oversightdemocrats.house.gov/news"
+        }
+      ],
       "sources": [
         "House Oversight",
-        "American Oversight",
-        "Congress.gov"
+        "American Oversight"
       ],
       "sourceLinks": [
         {
@@ -192,24 +216,28 @@
         {
           "label": "American Oversight",
           "url": "https://www.americanoversight.org/litigation"
-        },
-        {
-          "label": "Congress.gov",
-          "url": "https://www.congress.gov"
         }
       ],
       "evidenceItems": [
+        {
+          "kind": "Foundational Bill",
+          "title": "Executive Ethics & Inspector General Protections",
+          "source": "Oversight Subpoenas & Federal FOIA Enforcement",
+          "date": "Jul 4, 2025",
+          "summary": "Requires public disclosure of White House ethics waivers, foreign payments, and IG removal justifications.",
+          "url": "https://oversightdemocrats.house.gov/news"
+        },
         {
           "kind": "Court Docket",
           "title": "1:26-cv-04366: AMERICAN OVERSIGHT v. U.S. DEPARTMENT OF COMMERCE",
           "source": "CourtListener (District Court, District of Columbia)",
           "date": "Dec 14, 2026",
-          "summary": "Nature of suit: 895 Freedom of Information Act. Assigned judge: See docket.",
+          "summary": "Nature of suit: 895 Freedom of Information Act.",
           "url": "https://www.courtlistener.com"
         },
         {
           "kind": "Investigative & News",
-          "title": "Federal prosecutors might soon get more time to pursue contracting corruption cases - Government Executive",
+          "title": "Federal prosecutors might soon get more time to pursue contracting corruption cases",
           "source": "Government Executive",
           "date": "Dec 15, 2026",
           "summary": "Federal prosecutors might soon get more time to pursue contracting corruption cases Government Executive",
@@ -217,7 +245,7 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Trump Administration Plans Full-Spectrum Resistance of Congressional Oversight - The American Prospect",
+          "title": "Trump Administration Plans Full-Spectrum Resistance of Congressional Oversight",
           "source": "The American Prospect",
           "date": "Dec 15, 2026",
           "summary": "Trump Administration Plans Full-Spectrum Resistance of Congressional Oversight The American Prospect",
@@ -225,7 +253,7 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows - CNBC",
+          "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
           "source": "CNBC",
           "date": "Dec 15, 2026",
           "summary": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows CNBC",
@@ -233,15 +261,7 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Judiciary\u2019s Raskin Floats Blocking Funds as Trump Oversight Tool - Bloomberg Law News",
-          "source": "Bloomberg Law News",
-          "date": "Dec 15, 2026",
-          "summary": "Judiciary\u2019s Raskin Floats Blocking Funds as Trump Oversight Tool Bloomberg Law News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcDVBNDVqS3laTjNrS1RCNF83OVZKQWFKMm9LWWpRR2xSbXd3ZUs0cjhjd2lKS094bERaaGZzRVFvUGNWbTdiNTRWeEpxX3J2VnZLdjN4enVKbFhnLXBKaFZSYkdOTW5tOC1oZlZpMUxURlZ1U0Fzd0NIZjRlekl3LXJUaDdyai1vc25zd1lIY0Y2YkRiQktvNEswaFhka3oyV09FbFVRaVo4bGVCTFdTWVYzMlluM0E?oc=5"
-        },
-        {
-          "kind": "Investigative & News",
-          "title": "Egypt Strengthens Conflict Of Interest Oversight Through Presidential Decree No. 508 Of 2026 - Legal 500",
+          "title": "Egypt Strengthens Conflict Of Interest Oversight Through Presidential Decree No. 508 Of 2026",
           "source": "Legal 500",
           "date": "Dec 15, 2026",
           "summary": "Egypt Strengthens Conflict Of Interest Oversight Through Presidential Decree No. 508 Of 2026 Legal 500",
@@ -249,6 +269,12 @@
         }
       ],
       "sampleVotes": [
+        {
+          "member": "Executive Ethics & Inspector General Protections",
+          "districtOrState": "Oversight Subpoenas & Federal FOIA Enforcement",
+          "vote": "Foundational Bill",
+          "voteDate": "Jul 4, 2025"
+        },
         {
           "member": "1:26-cv-04366: AMERICAN OVERSIGHT v. U.S. DEPARTMENT OF COMMERCE",
           "districtOrState": "CourtListener (District Court, District of Columbia)",
@@ -266,12 +292,6 @@
           "districtOrState": "The American Prospect",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
-        },
-        {
-          "member": "Voters more concerned about corruption in Trump admin. than anywhere else, C",
-          "districtOrState": "CNBC",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
         }
       ],
       "infographicData": {
@@ -279,7 +299,7 @@
         "stageLabel": "Subpoenas & FOIA Litigation Active",
         "activityBars": [
           {
-            "category": "Bills & Rules",
+            "category": "Bills & Laws",
             "count": 1
           },
           {
@@ -288,24 +308,24 @@
           },
           {
             "category": "Press & Oversight",
-            "count": 6
+            "count": 5
           }
         ],
         "statTiles": [
           {
-            "value": "119th",
-            "label": "Congress Track"
+            "value": "1",
+            "label": "Key Bills"
           },
           {
             "value": "1",
             "label": "Court Dockets"
           },
           {
-            "value": "6",
-            "label": "7-Day Reports"
+            "value": "5",
+            "label": "7-Day Signals"
           }
         ],
-        "bottomLine": "Sole-source federal contracts, donor-linked regulatory decisions, and ethics waivers face delayed public accountability. This week: Federal prosecutors might soon get more time to pursue contracting corruption cases."
+        "bottomLine": "Taxpayer contract awards and donor-linked regulatory favors remain shielded from public audit."
       }
     },
     {
@@ -316,18 +336,29 @@
       "statusCategory": "blocked",
       "congressAction": {
         "actor": "House Energy & Commerce",
-        "date": "Dec 15, 2026",
-        "summary": "Committee & oversight tracking: Democratic-controlled Congress to seek 'Medicare for All' bill after January, senators say - Reuters"
+        "date": "Feb 21, 2025",
+        "summary": "Lawmakers push bills to cap insulin/drug prices and halt Medicaid coverage purges."
       },
       "frictionPoint": {
         "actor": "HHS / CMS Administrative Delays",
-        "date": "Dec 15, 2026",
-        "summary": "Latest development (Modern Healthcare): Congress passes Medicare physician pay fix, health extenders - Modern Healthcare"
+        "date": "Dec 11, 2026",
+        "summary": "CMS administrative delays and Senate floor holds stall benefit expansion rules. Active docket: ZING HEALTH OF MICHIGAN, INC. v. DEPARTMENT OF HEALTH AND HUMAN SERVICES (1:26-cv-04362)."
       },
-      "realWorldImpact": "Eligible patients face ongoing coverage redetermination hurdles and higher out-of-pocket prescription costs. This week: Democratic-controlled Congress to seek 'Medicare for All' bill after January, senators say.",
+      "realWorldImpact": "Millions risk procedural Medicaid disenrollment and higher out-of-pocket prescription costs. Latest signal: Democratic-controlled Congress to seek 'Medicare for All' bill after January, senators say.",
       "keyDocketOrBill": "HHS / CMS Federal Register",
-      "docketDate": "Tracked Dec 15, 2026",
-      "docketUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRWZUdkR6RkN3MTU0LTR4aTUxcldlcGYtaFNYb1hnWUtOTG82T3g4UXF4Q0FvQTN2cVF0T2dVa1Bzb1M4WnNrVU56dmF0OHVfOW9lQXpLazVpQmlEQXFWV0NWaURSUzctVm5ocnhaNzVnUnRwRkhFalBJN1RoY3lyZEpYVTh4YlVocVRVMzh6dXEyTnRINkViZVQ4TERodk5iZy0tTUl3dXN5WEI0SHlkR1laOUI5eHRsaEhFQWdaRHAzYzZPQjYteFczVzRadw?oc=5",
+      "docketDate": "Updated Feb 21, 2025",
+      "docketUrl": "https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%2C%22search%22%3A%22Medicare%20drug%20price%22%7D",
+      "foundationalBills": [
+        {
+          "billNumber": "Medicare Drug Price & ACA Subsidy Protection Acts",
+          "shortTitle": "Medicare Drug Price & ACA Subsidy Protection Acts",
+          "voteSummary": "119th Congress \u2022 Pending Senate Floor Action",
+          "punchline": "Extends enhanced ACA premium tax credits and expands Medicare drug price negotiation caps.",
+          "latestOfficialAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+          "actionDate": "Feb 21, 2025",
+          "url": "https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%2C%22search%22%3A%22Medicare%20drug%20price%22%7D"
+        }
+      ],
       "sources": [
         "Congress.gov",
         "CMS.gov"
@@ -344,8 +375,40 @@
       ],
       "evidenceItems": [
         {
+          "kind": "Foundational Bill",
+          "title": "Medicare Drug Price & ACA Subsidy Protection Acts",
+          "source": "119th Congress \u2022 Pending Senate Floor Action",
+          "date": "Feb 21, 2025",
+          "summary": "Extends enhanced ACA premium tax credits and expands Medicare drug price negotiation caps.",
+          "url": "https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%2C%22search%22%3A%22Medicare%20drug%20price%22%7D"
+        },
+        {
+          "kind": "Court Docket",
+          "title": "1:26-cv-04362: ZING HEALTH OF MICHIGAN, INC. v. DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+          "source": "CourtListener (District Court, District of Columbia)",
+          "date": "Dec 11, 2026",
+          "summary": "Nature of suit: Federal civil/FOIA docket.",
+          "url": "https://www.courtlistener.com"
+        },
+        {
+          "kind": "Court Docket",
+          "title": "1:26-cv-02675: PHI HEALTH, LLC v. UMR, INC.",
+          "source": "CourtListener (District Court, S.D. Indiana)",
+          "date": "Dec 8, 2026",
+          "summary": "Nature of suit: Federal civil/FOIA docket.",
+          "url": "https://www.courtlistener.com"
+        },
+        {
+          "kind": "Court Docket",
+          "title": "26-80091: American Healthcare Systems Corp., Inc.",
+          "source": "CourtListener (United States Bankruptcy Court, N.D. Texas)",
+          "date": "Dec 6, 2026",
+          "summary": "Nature of suit: Federal civil/FOIA docket.",
+          "url": "https://www.courtlistener.com"
+        },
+        {
           "kind": "Investigative & News",
-          "title": "Democratic-controlled Congress to seek 'Medicare for All' bill after January, senators say - Reuters",
+          "title": "Democratic-controlled Congress to seek 'Medicare for All' bill after January, senators say",
           "source": "Reuters",
           "date": "Dec 15, 2026",
           "summary": "Democratic-controlled Congress to seek 'Medicare for All' bill after January, senators say Reuters",
@@ -353,7 +416,7 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Congress passes Medicare physician pay fix, health extenders - Modern Healthcare",
+          "title": "Congress passes Medicare physician pay fix, health extenders",
           "source": "Modern Healthcare",
           "date": "Dec 15, 2026",
           "summary": "Congress passes Medicare physician pay fix, health extenders Modern Healthcare",
@@ -361,7 +424,7 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Congressional leaders release standalone health package; vote expected next week - American Hospital Association",
+          "title": "Congressional leaders release standalone health package; vote expected next week",
           "source": "American Hospital Association",
           "date": "Dec 15, 2026",
           "summary": "Congressional leaders release standalone health package; vote expected next week American Hospital Association",
@@ -369,15 +432,7 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Congress passes stopgap funding bill with \u2018skinny\u2019 health package. Here\u2019s what\u2019s in it - STAT",
-          "source": "STAT",
-          "date": "Dec 15, 2026",
-          "summary": "Congress passes stopgap funding bill with \u2018skinny\u2019 health package. Here\u2019s what\u2019s in it STAT",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSTFlVmk1bWF0Ti1BN0ZFMVFudVRLZFpsbEgwVzdwcWRRQ3VNM1UzUzJnYUxjNFV5endQUU9WUkQ0NGQ3RGhzZFZNN2lZckhkTUhPSExzX0dfcXd2dnlKOXdNaUZpMS1IbW1Lb2lHemZTWUFlcGMzSkl2bnZlYnhOUkFfTWQ?oc=5"
-        },
-        {
-          "kind": "Investigative & News",
-          "title": "Congress Approves Temporary Medicare Physician Payment Increase - American Academy of Audiology",
+          "title": "Congress Approves Temporary Medicare Physician Payment Increase",
           "source": "American Academy of Audiology",
           "date": "Dec 15, 2026",
           "summary": "Congress Approves Temporary Medicare Physician Payment Increase American Academy of Audiology",
@@ -386,28 +441,28 @@
       ],
       "sampleVotes": [
         {
-          "member": "Democratic-controlled Congress to seek 'Medicare for All' bill after January",
-          "districtOrState": "Reuters",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
+          "member": "Medicare Drug Price & ACA Subsidy Protection Acts",
+          "districtOrState": "119th Congress \u2022 Pending Senate Floor Action",
+          "vote": "Foundational Bill",
+          "voteDate": "Feb 21, 2025"
         },
         {
-          "member": "Congress passes Medicare physician pay fix, health extenders - Modern Health",
-          "districtOrState": "Modern Healthcare",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
+          "member": "1:26-cv-04362: ZING HEALTH OF MICHIGAN, INC. v. DEPARTMENT OF HEALTH AND HUM",
+          "districtOrState": "CourtListener (District Court, District of Columbia)",
+          "vote": "Court Docket",
+          "voteDate": "Dec 11, 2026"
         },
         {
-          "member": "Congressional leaders release standalone health package; vote expected next ",
-          "districtOrState": "American Hospital Association",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
+          "member": "1:26-cv-02675: PHI HEALTH, LLC v. UMR, INC.",
+          "districtOrState": "CourtListener (District Court, S.D. Indiana)",
+          "vote": "Court Docket",
+          "voteDate": "Dec 8, 2026"
         },
         {
-          "member": "Congress passes stopgap funding bill with \u2018skinny\u2019 health package. Here\u2019s wh",
-          "districtOrState": "STAT",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
+          "member": "26-80091: American Healthcare Systems Corp., Inc.",
+          "districtOrState": "CourtListener (United States Bankruptcy Court, N.D. Texas)",
+          "vote": "Court Docket",
+          "voteDate": "Dec 6, 2026"
         }
       ],
       "infographicData": {
@@ -415,33 +470,33 @@
         "stageLabel": "Agency Rulemaking & Senate Hold",
         "activityBars": [
           {
-            "category": "Bills & Rules",
+            "category": "Bills & Laws",
             "count": 1
           },
           {
             "category": "Court Dockets",
-            "count": 0
+            "count": 4
           },
           {
             "category": "Press & Oversight",
-            "count": 6
+            "count": 5
           }
         ],
         "statTiles": [
           {
-            "value": "119th",
-            "label": "Congress Track"
+            "value": "1",
+            "label": "Key Bills"
           },
           {
-            "value": "Active",
-            "label": "Agency Review"
+            "value": "4",
+            "label": "Court Dockets"
           },
           {
-            "value": "6",
-            "label": "7-Day Reports"
+            "value": "5",
+            "label": "7-Day Signals"
           }
         ],
-        "bottomLine": "Eligible patients face ongoing coverage redetermination hurdles and higher out-of-pocket prescription costs. This week: Democratic-controlled Congress to seek 'Medicare for All' bill after January, senators say."
+        "bottomLine": "Millions risk procedural Medicaid disenrollment and higher out-of-pocket prescription costs."
       }
     },
     {
@@ -452,18 +507,29 @@
       "statusCategory": "scotus",
       "congressAction": {
         "actor": "House & Senate Judiciary",
-        "date": "Dec 1, 2026",
-        "summary": "HR 11173 (Apollo Space Era Memorial Authorization Act): Referred to the House Committee on Natural Resources."
+        "date": "Mar 5, 2025",
+        "summary": "Federal voting access bills advance in committee to set uniform ballot and registration standards."
       },
       "frictionPoint": {
         "actor": "SCOTUS Shadow Docket & State Suits",
         "date": "Dec 10, 2026",
-        "summary": "Active litigation in Democratic National Committee v. Belangia (2:26-cv-06324, District Court, D. South Carolina) testing executive compliance and disclosure."
+        "summary": "SCOTUS shadow docket rulings and state suits restrict mail-ballot grace periods and VRA claims. Active docket: Democratic National Committee v. Belangia (2:26-cv-06324)."
       },
-      "realWorldImpact": "Mail-ballot receipt windows and voter-roll challenge rules remain unsettled across key battleground states. This week: The Fight to Protect the National Voter Registration Act at the U.S. Supreme Court.",
-      "keyDocketOrBill": "2:26-cv-06324 \u2022 Democratic National Committee v. B",
-      "docketDate": "Filed Dec 10, 2026",
-      "docketUrl": "https://www.supremecourt.gov/docket/docket.aspx",
+      "realWorldImpact": "Voters face shifting mail-ballot deadlines and aggressive last-minute roll purges across battleground states. Latest signal: The Fight to Protect the National Voter Registration Act at the U.S. Supreme Court.",
+      "keyDocketOrBill": "SupremeCourt.gov Docket",
+      "docketDate": "Updated Mar 5, 2025",
+      "docketUrl": "https://www.congress.gov/bill/119th-congress/house-bill/14",
+      "foundationalBills": [
+        {
+          "billNumber": "H.R. 14 \u2014 John R. Lewis Voting Rights Advancement Act",
+          "shortTitle": "John R. Lewis Voting Rights Advancement Act",
+          "voteSummary": "119th Congress \u2022 House Judiciary Referral",
+          "punchline": "Restores federal preclearance for states with repeated voting discrimination and protects mail-ballot access.",
+          "latestOfficialAction": "Referred to the House Committee on the Judiciary.",
+          "actionDate": "Mar 5, 2025",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/14"
+        }
+      ],
       "sources": [
         "Democracy Docket",
         "SupremeCourt.gov"
@@ -480,19 +546,27 @@
       ],
       "evidenceItems": [
         {
+          "kind": "Foundational Bill",
+          "title": "H.R. 14 \u2014 John R. Lewis Voting Rights Advancement Act",
+          "source": "119th Congress \u2022 House Judiciary Referral",
+          "date": "Mar 5, 2025",
+          "summary": "Restores federal preclearance for states with repeated voting discrimination and protects mail-ballot access.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/14"
+        },
+        {
           "kind": "Legislation",
-          "title": "HR 11173 \u2014 Apollo Space Era Memorial Authorization Act",
+          "title": "HR 3071 \u2014 Increasing Penalties for Offshore Polluters Act",
           "source": "Congress.gov (119th)",
-          "date": "Dec 1, 2026",
-          "summary": "Referred to the House Committee on Natural Resources.",
-          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11173"
+          "date": "Apr 29, 2025",
+          "summary": "Referred to the Subcommittee on Water Resources and Environment.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/3071"
         },
         {
           "kind": "Court Docket",
           "title": "2:26-cv-06324: Democratic National Committee v. Belangia",
           "source": "CourtListener (District Court, D. South Carolina)",
           "date": "Dec 10, 2026",
-          "summary": "Nature of suit: 441 Civil Rights: Voting. Assigned judge: Richard Mark Gergel.",
+          "summary": "Nature of suit: 441 Civil Rights: Voting.",
           "url": "https://www.courtlistener.com"
         },
         {
@@ -500,12 +574,12 @@
           "title": "1:26-cv-07151: League of Women Voters of Colorado v. Griswold",
           "source": "CourtListener (District Court, D. Colorado)",
           "date": "Dec 10, 2026",
-          "summary": "Nature of suit: 441 Civil Rights: Voting. Assigned judge: See docket.",
+          "summary": "Nature of suit: 441 Civil Rights: Voting.",
           "url": "https://www.courtlistener.com"
         },
         {
           "kind": "Investigative & News",
-          "title": "The Fight to Protect the National Voter Registration Act at the U.S. Supreme Court - Campaign Legal Center",
+          "title": "The Fight to Protect the National Voter Registration Act at the U.S. Supreme Court",
           "source": "Campaign Legal Center",
           "date": "Dec 15, 2026",
           "summary": "The Fight to Protect the National Voter Registration Act at the U.S. Supreme Court Campaign Legal Center",
@@ -513,7 +587,15 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Supreme Court redistricting effort reflects Mississippi\u2019s changing political realities - Magnolia Tribune",
+          "title": "Black Voting Power Is at Stake in Fight Over Mississippi\u2019s Legislative and Judicial Maps",
+          "source": "Capital B News",
+          "date": "Dec 15, 2026",
+          "summary": "Black Voting Power Is at Stake in Fight Over Mississippi\u2019s Legislative and Judicial Maps Capital B News",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVJ0b1Rud1IwUnJWWXdEUmJCQnVrOVE4bW8tUlB0b1hMTTNCeWE2SHNXUnN4eXZPeVFyREpCNldWVmp5MmNadWkwMExQeWxXazE2V2hSWGZVc3Fjbi1nUVRuamFvaHRXSkhUUzBRRmZrd0ZaRG94Qm5JVG5uWkFOUkNZeWFWdw?oc=5"
+        },
+        {
+          "kind": "Investigative & News",
+          "title": "Supreme Court redistricting effort reflects Mississippi\u2019s changing political realities",
           "source": "Magnolia Tribune",
           "date": "Dec 15, 2026",
           "summary": "Supreme Court redistricting effort reflects Mississippi\u2019s changing political realities Magnolia Tribune",
@@ -521,35 +603,25 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Padilla, Voting Rights Groups Sound Alarm on Republican Voter Suppression Effort at Supreme Court - Senator Alex Padilla (.gov)",
+          "title": "Padilla, Voting Rights Groups Sound Alarm on Republican Voter Suppression Effort at Supreme Court",
           "source": "Senator Alex Padilla (.gov)",
           "date": "Dec 15, 2026",
           "summary": "Padilla, Voting Rights Groups Sound Alarm on Republican Voter Suppression Effort at Supreme Court Senator Alex Padilla (.gov)",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYlV2eTJoMEJCeW9hQjRYdHdDSHRpYS0waElsSXpGY3BDN3E3YXNCYkNIQkoxYWZzWmg0bkRhNkk3NXRKLW5QdDNFNnNKWEI1VHhTQmVZQ09GVTkyWUdjZEF0WVR3LVNQdmZZeXFBNExjZ3VxeHBpczZCQmwzdVk5WG92NzN5UXlUbnpZc091ZzBId0UwRTFHQWgyeWtJdDljd3pGamlPb2hmLWhud2J1RTAxbFJ4Yjk2U3pMRWszdzExZ1FnY2d3YU8wdF9HU2o0U2dXc2tia09pUmxHXzg4THl3ZF9XOHM?oc=5"
-        },
-        {
-          "kind": "Investigative & News",
-          "title": "Did voting rights losses mobilize voters? - Niskanen Center",
-          "source": "Niskanen Center",
-          "date": "Dec 15, 2026",
-          "summary": "Did voting rights losses mobilize voters? Niskanen Center",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnOFFhLXVrbFk2am94d2JVbFNuX0ZuU3pldEFkS0Z6ekhwazhQeFVQbDY2LU9kbENzZnZwZ2xPeEU2UW1CR1g1b0tGQzF1MTZQTnZYYmlnNnhHUkRaMXRuZVdGRkJ3OWtMTkZ6RVNnUUNoR1dWaXlyN3Rrc2E?oc=5"
-        },
-        {
-          "kind": "Investigative & News",
-          "title": "Lt Gov Hosemann statement on the passage of Supreme Court redistricting - Picayune Item",
-          "source": "Picayune Item",
-          "date": "Dec 15, 2026",
-          "summary": "Lt Gov Hosemann statement on the passage of Supreme Court redistricting Picayune Item",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjk0ejlmS2tBZjhxbFI0LXU0VDlMSjRQOE5hWGNyeGhOWE9OZGtWUHRMUjZlSjgta2dOR1VNbHpCZ19GTzdtaFNkczlvUEI2dThPa0lsNTlTaWE3YjlBNDdtcFY1NUwxT2pVVENUd3kyWTZUZmFabDFRaVExZ2xVZDFpdG8yaVJLRWo4WjRtdkxjSjBMRWEwb0JyaTlCWFJzLWl5LXJBOWk?oc=5"
         }
       ],
       "sampleVotes": [
         {
-          "member": "HR 11173 \u2014 Apollo Space Era Memorial Authorization Act",
+          "member": "H.R. 14 \u2014 John R. Lewis Voting Rights Advancement Act",
+          "districtOrState": "119th Congress \u2022 House Judiciary Referral",
+          "vote": "Foundational Bill",
+          "voteDate": "Mar 5, 2025"
+        },
+        {
+          "member": "HR 3071 \u2014 Increasing Penalties for Offshore Polluters Act",
           "districtOrState": "Congress.gov (119th)",
           "vote": "Legislation",
-          "voteDate": "Dec 1, 2026"
+          "voteDate": "Apr 29, 2025"
         },
         {
           "member": "2:26-cv-06324: Democratic National Committee v. Belangia",
@@ -562,12 +634,6 @@
           "districtOrState": "CourtListener (District Court, D. Colorado)",
           "vote": "Court Docket",
           "voteDate": "Dec 10, 2026"
-        },
-        {
-          "member": "The Fight to Protect the National Voter Registration Act at the U.S. Supreme",
-          "districtOrState": "Campaign Legal Center",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
         }
       ],
       "infographicData": {
@@ -575,8 +641,8 @@
         "stageLabel": "Pending High Court & Appellate Review",
         "activityBars": [
           {
-            "category": "Bills & Rules",
-            "count": 1
+            "category": "Bills & Laws",
+            "count": 2
           },
           {
             "category": "Court Dockets",
@@ -584,24 +650,24 @@
           },
           {
             "category": "Press & Oversight",
-            "count": 6
+            "count": 5
           }
         ],
         "statTiles": [
           {
-            "value": "1",
-            "label": "Active Bills"
+            "value": "2",
+            "label": "Key Bills"
           },
           {
             "value": "2",
             "label": "Court Dockets"
           },
           {
-            "value": "6",
-            "label": "7-Day Reports"
+            "value": "5",
+            "label": "7-Day Signals"
           }
         ],
-        "bottomLine": "Mail-ballot receipt windows and voter-roll challenge rules remain unsettled across key battleground states. This week: The Fight to Protect the National Voter Registration Act at the U.S. Supreme Court."
+        "bottomLine": "Voters face shifting mail-ballot deadlines and aggressive last-minute roll purges across battleground states."
       }
     },
     {
@@ -612,18 +678,29 @@
       "statusCategory": "injunction",
       "congressAction": {
         "actor": "House Appropriations & Oversight",
-        "date": "Dec 9, 2026",
-        "summary": "S 5691 (Memorializing Peace Corps Service Act): Held at the desk."
+        "date": "Feb 10, 2025",
+        "summary": "Appropriations riders demand detention oversight, due-process tracking, and family-unity guardrails."
       },
       "frictionPoint": {
         "actor": "DHS Directives & Circuit Appeals",
         "date": "Dec 15, 2026",
-        "summary": "Active litigation in Lopez Lopez v. U.S. Department of Homeland Security (5:26-cv-02092, District Court, S.D. Texas) testing executive compliance and disclosure."
+        "summary": "DHS enforcement directives and rapid circuit appeals clash with district court injunctions. Active docket: Alizadeh v. Secretary, Department of Homeland Security (6:26-cv-02921)."
       },
-      "realWorldImpact": "Mixed-status families and asylum applicants face rapid enforcement shifts pending federal appellate rulings. This week: Ruling could prompt release of ICE detainee records.",
-      "keyDocketOrBill": "5:26-cv-02092 \u2022 Lopez Lopez v. U.S. Department of ",
-      "docketDate": "Filed Dec 15, 2026",
-      "docketUrl": "https://www.courtlistener.com/?q=%22Immigration+and+Customs+Enforcement%22&type=d&order_by=dateFiled+desc",
+      "realWorldImpact": "Mixed-status families and asylum seekers face sudden enforcement shifts pending appellate rulings. Latest signal: Ruling could prompt release of ICE detainee records.",
+      "keyDocketOrBill": "CourtListener DHS / ICE Dockets",
+      "docketDate": "Updated Feb 10, 2025",
+      "docketUrl": "https://www.courtlistener.com/?q=%22Immigration+and+Customs+Enforcement%22&type=d",
+      "foundationalBills": [
+        {
+          "billNumber": "DHS Detention Oversight & Due Process Litigation",
+          "shortTitle": "DHS Detention Oversight & Due Process Litigation",
+          "voteSummary": "Active Federal Injunctions \u2022 Circuit Court Review",
+          "punchline": "Enforces constitutional due-process hearings, birthright citizenship protections, and detention facility inspections.",
+          "latestOfficialAction": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 10.",
+          "actionDate": "Feb 10, 2025",
+          "url": "https://www.courtlistener.com/?q=%22Immigration+and+Customs+Enforcement%22&type=d"
+        }
+      ],
       "sources": [
         "CourtListener RECAP",
         "Clerk.House.gov"
@@ -640,27 +717,43 @@
       ],
       "evidenceItems": [
         {
-          "kind": "Legislation",
-          "title": "S 5691 \u2014 Memorializing Peace Corps Service Act",
-          "source": "Congress.gov (119th)",
-          "date": "Dec 9, 2026",
-          "summary": "Held at the desk.",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5691"
+          "kind": "Foundational Bill",
+          "title": "DHS Detention Oversight & Due Process Litigation",
+          "source": "Active Federal Injunctions \u2022 Circuit Court Review",
+          "date": "Feb 10, 2025",
+          "summary": "Enforces constitutional due-process hearings, birthright citizenship protections, and detention facility inspections.",
+          "url": "https://www.courtlistener.com/?q=%22Immigration+and+Customs+Enforcement%22&type=d"
         },
         {
           "kind": "Legislation",
-          "title": "S 5717 \u2014 A bill to amend title 36, United States Code, to move the place of incorporation and domicile of the National Woman's Relief Corps to Illinois, to move the principal office of such Corps to Murphysboro, Illinois, and for other purposes.",
+          "title": "S 4926 \u2014 State Firearms Dealer Licensing Enhancement Act",
           "source": "Congress.gov (119th)",
-          "date": "Nov 12, 2026",
+          "date": "Jun 24, 2026",
           "summary": "Read twice and referred to the Committee on the Judiciary.",
-          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5717"
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4926"
+        },
+        {
+          "kind": "Legislation",
+          "title": "S 5825 \u2014 Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
+          "source": "Congress.gov (119th)",
+          "date": "Nov 30, 2026",
+          "summary": "Read twice and referred to the Committee on the Judiciary.",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5825"
+        },
+        {
+          "kind": "Court Docket",
+          "title": "6:26-cv-02921: Alizadeh v. Secretary, Department of Homeland Security",
+          "source": "CourtListener (District Court, M.D. Florida)",
+          "date": "Dec 15, 2026",
+          "summary": "Nature of suit: Federal civil/FOIA docket.",
+          "url": "https://www.courtlistener.com"
         },
         {
           "kind": "Court Docket",
           "title": "5:26-cv-02092: Lopez Lopez v. U.S. Department of Homeland Security",
           "source": "CourtListener (District Court, S.D. Texas)",
           "date": "Dec 15, 2026",
-          "summary": "Nature of suit: Federal civil/FOIA docket. Assigned judge: Marina Garcia Marmolejo.",
+          "summary": "Nature of suit: Federal civil/FOIA docket.",
           "url": "https://www.courtlistener.com"
         },
         {
@@ -668,20 +761,12 @@
           "title": "2:26-cv-00516: Perez v. U.S. Immigration and Customs Enforcement",
           "source": "CourtListener (District Court, E.D. Kentucky)",
           "date": "Dec 15, 2026",
-          "summary": "Nature of suit: Federal civil/FOIA docket. Assigned judge: Claria Horn Boom.",
-          "url": "https://www.courtlistener.com"
-        },
-        {
-          "kind": "Court Docket",
-          "title": "1:26-cv-04127: P. v. U.S. Department of Homeland Security (DHS)",
-          "source": "CourtListener (District Court, E.D. Virginia)",
-          "date": "Dec 15, 2026",
-          "summary": "Nature of suit: Federal civil/FOIA docket. Assigned judge: See docket.",
+          "summary": "Nature of suit: Federal civil/FOIA docket.",
           "url": "https://www.courtlistener.com"
         },
         {
           "kind": "Investigative & News",
-          "title": "Ruling could prompt release of ICE detainee records - Plymouth Independent",
+          "title": "Ruling could prompt release of ICE detainee records",
           "source": "Plymouth Independent",
           "date": "Dec 15, 2026",
           "summary": "Ruling could prompt release of ICE detainee records Plymouth Independent",
@@ -689,7 +774,7 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "ICE Habeas Ruling Frees Bucks County Man, Flags Inaccurate Filings - immigration-analytics.com",
+          "title": "ICE Habeas Ruling Frees Bucks County Man, Flags Inaccurate Filings",
           "source": "immigration-analytics.com",
           "date": "Dec 15, 2026",
           "summary": "ICE Habeas Ruling Frees Bucks County Man, Flags Inaccurate Filings immigration-analytics.com",
@@ -697,15 +782,7 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Judge Again Orders Trump Administration to Remove Immigration Enforcement Rules From FEMA Grants - U.S. News & World Report",
-          "source": "U.S. News & World Report",
-          "date": "Dec 15, 2026",
-          "summary": "Judge Again Orders Trump Administration to Remove Immigration Enforcement Rules From FEMA Grants U.S. News & World Report",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcDczSi1vcm5DZjZNUnlrQ2U0eGU1ZFRmQTI4OXExc09OaW1sdUd1SUdILXd3aEhFR09GLUNOMkMwc296ZlVVejItS0U3UDdFa1NTc0NHWnRLeV9sa3c1UGpkaXhOaHd6R1pncjNUTzFsYkREWVJaMHVyeE5FNk1rV1hOeGNJYzNyaEZoU2RRZUluNmdRX2hwS1Q1XzR1UDZ1ZDRaZ1VTVXZPMmpfSFJ5WFE1MlhiVzdIWFU1c2hzY3NUbEp5SXJfZEJNTGR5dEl6dHcxdXVEOXV2NHp2VS1VbWZXemdrVFBp?oc=5"
-        },
-        {
-          "kind": "Investigative & News",
-          "title": "California can't enforce mask ban on ICE agents after federal ruling. What to know - Sacramento Bee",
+          "title": "California can't enforce mask ban on ICE agents after federal ruling. What to know",
           "source": "Sacramento Bee",
           "date": "Dec 15, 2026",
           "summary": "California can't enforce mask ban on ICE agents after federal ruling. What to know Sacramento Bee",
@@ -713,35 +790,35 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "A New Law Is Forcing Virginia Sheriffs to Suspend Their ICE Partnerships - Bolts",
-          "source": "Bolts",
+          "title": "Judge Again Orders Trump Administration to Remove Immigration Enforcement Rules From FEMA Grants",
+          "source": "U.S. News & World Report",
           "date": "Dec 15, 2026",
-          "summary": "A New Law Is Forcing Virginia Sheriffs to Suspend Their ICE Partnerships Bolts",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb2R6Z0QxbDBPamdhZzVDS2RQMWZib01hWEgwdEQyQ0RPYTIxWm5HMXBPY2YwV2FuU1RYRC1SS1A2N1YyX0VvS0JTMmNycm96S1pJQldkR2RjeXB0bVpGV0dHNFNpd3ozVnk0N0JRal9WdHVEY0lZZlNkZFN4aGlRYTUwcnhuNWxN?oc=5"
+          "summary": "Judge Again Orders Trump Administration to Remove Immigration Enforcement Rules From FEMA Grants U.S. News & World Report",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcDczSi1vcm5DZjZNUnlrQ2U0eGU1ZFRmQTI4OXExc09OaW1sdUd1SUdILXd3aEhFR09GLUNOMkMwc296ZlVVejItS0U3UDdFa1NTc0NHWnRLeV9sa3c1UGpkaXhOaHd6R1pncjNUTzFsYkREWVJaMHVyeE5FNk1rV1hOeGNJYzNyaEZoU2RRZUluNmdRX2hwS1Q1XzR1UDZ1ZDRaZ1VTVXZPMmpfSFJ5WFE1MlhiVzdIWFU1c2hzY3NUbEp5SXJfZEJNTGR5dEl6dHcxdXVEOXV2NHp2VS1VbWZXemdrVFBp?oc=5"
         }
       ],
       "sampleVotes": [
         {
-          "member": "S 5691 \u2014 Memorializing Peace Corps Service Act",
+          "member": "DHS Detention Oversight & Due Process Litigation",
+          "districtOrState": "Active Federal Injunctions \u2022 Circuit Court Review",
+          "vote": "Foundational Bill",
+          "voteDate": "Feb 10, 2025"
+        },
+        {
+          "member": "S 4926 \u2014 State Firearms Dealer Licensing Enhancement Act",
           "districtOrState": "Congress.gov (119th)",
           "vote": "Legislation",
-          "voteDate": "Dec 9, 2026"
+          "voteDate": "Jun 24, 2026"
         },
         {
-          "member": "S 5717 \u2014 A bill to amend title 36, United States Code, to move the place of ",
+          "member": "S 5825 \u2014 Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
           "districtOrState": "Congress.gov (119th)",
           "vote": "Legislation",
-          "voteDate": "Nov 12, 2026"
+          "voteDate": "Nov 30, 2026"
         },
         {
-          "member": "5:26-cv-02092: Lopez Lopez v. U.S. Department of Homeland Security",
-          "districtOrState": "CourtListener (District Court, S.D. Texas)",
-          "vote": "Court Docket",
-          "voteDate": "Dec 15, 2026"
-        },
-        {
-          "member": "2:26-cv-00516: Perez v. U.S. Immigration and Customs Enforcement",
-          "districtOrState": "CourtListener (District Court, E.D. Kentucky)",
+          "member": "6:26-cv-02921: Alizadeh v. Secretary, Department of Homeland Security",
+          "districtOrState": "CourtListener (District Court, M.D. Florida)",
           "vote": "Court Docket",
           "voteDate": "Dec 15, 2026"
         }
@@ -751,7 +828,7 @@
         "stageLabel": "Federal Court Injunction & Appeals",
         "activityBars": [
           {
-            "category": "Bills & Rules",
+            "category": "Bills & Laws",
             "count": 6
           },
           {
@@ -760,24 +837,24 @@
           },
           {
             "category": "Press & Oversight",
-            "count": 6
+            "count": 5
           }
         ],
         "statTiles": [
           {
             "value": "6",
-            "label": "Active Bills"
+            "label": "Key Bills"
           },
           {
             "value": "5",
             "label": "Court Dockets"
           },
           {
-            "value": "6",
-            "label": "7-Day Reports"
+            "value": "5",
+            "label": "7-Day Signals"
           }
         ],
-        "bottomLine": "Mixed-status families and asylum applicants face rapid enforcement shifts pending federal appellate rulings. This week: Ruling could prompt release of ICE detainee records."
+        "bottomLine": "Mixed-status families and asylum seekers face sudden enforcement shifts pending appellate rulings."
       }
     },
     {
@@ -788,18 +865,29 @@
       "statusCategory": "blocked",
       "congressAction": {
         "actor": "House Science & Energy Committees",
-        "date": "Dec 15, 2026",
-        "summary": "Committee & oversight tracking: An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns - Inside Climate News"
+        "date": "Sep 19, 2025",
+        "summary": "Bipartisan bills require hyperscale AI data centers to pay their own grid upgrade and power costs."
       },
       "frictionPoint": {
         "actor": "FERC & Executive Preemption Order",
         "date": "Dec 15, 2026",
-        "summary": "Latest development (WBUR): How will Congress regulate data centers? - WBUR"
+        "summary": "FERC tariff deadlocks and federal preemption orders block state utility ratepayer protections."
       },
-      "realWorldImpact": "Residential ratepayers in high-growth data-center corridors face rising utility transmission surcharges. This week: An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns.",
-      "keyDocketOrBill": "FERC & Congress.gov Tracker",
-      "docketDate": "Tracked Dec 15, 2026",
-      "docketUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2dkZ2FkbmhfbkFGRnh5bzhHd250QnVhb2tHeUVTLURpS3JnVnNQZG45MFFnQmdUelczemZSNDU3eG1najRVeUpnbHB4NkxuU1VndlladGtEdzRVbjM0MnNiYTktNTZzYWdENnduRXd6cm5hMnl1UXVza21MVVFIMWxYcEdld2R5bkJ1aWhB?oc=5",
+      "realWorldImpact": "Local households in data-center corridors absorb higher monthly electric transmission bills. Latest signal: An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate W\u2026.",
+      "keyDocketOrBill": "FERC & Grid Tariff Tracker",
+      "docketDate": "Updated Sep 19, 2025",
+      "docketUrl": "https://www.ferc.gov/news-events/news",
+      "foundationalBills": [
+        {
+          "billNumber": "Grid Reliability & Data Center Ratepayer Protection",
+          "shortTitle": "Grid Reliability & Data Center Ratepayer Protection",
+          "voteSummary": "119th Congress \u2022 Energy & Commerce Review",
+          "punchline": "Shields residential electric customers from subsidizing dedicated transmission lines for hyperscale AI campuses.",
+          "latestOfficialAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+          "actionDate": "Sep 19, 2025",
+          "url": "https://www.ferc.gov/news-events/news"
+        }
+      ],
       "sources": [
         "Congress.gov",
         "FERC.gov"
@@ -816,8 +904,24 @@
       ],
       "evidenceItems": [
         {
+          "kind": "Foundational Bill",
+          "title": "Grid Reliability & Data Center Ratepayer Protection",
+          "source": "119th Congress \u2022 Energy & Commerce Review",
+          "date": "Sep 19, 2025",
+          "summary": "Shields residential electric customers from subsidizing dedicated transmission lines for hyperscale AI campuses.",
+          "url": "https://www.ferc.gov/news-events/news"
+        },
+        {
+          "kind": "Legislation",
+          "title": "HR 3679 \u2014 Small Business Artificial Intelligence Advancement Act",
+          "source": "Congress.gov (119th)",
+          "date": "Feb 24, 2026",
+          "summary": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/3679"
+        },
+        {
           "kind": "Investigative & News",
-          "title": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns - Inside Climate News",
+          "title": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns",
           "source": "Inside Climate News",
           "date": "Dec 15, 2026",
           "summary": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns Inside Climate News",
@@ -825,7 +929,7 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "How will Congress regulate data centers? - WBUR",
+          "title": "How will Congress regulate data centers?",
           "source": "WBUR",
           "date": "Dec 15, 2026",
           "summary": "How will Congress regulate data centers? WBUR",
@@ -833,7 +937,7 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Osage Nation Congress approves moratorium on data centers - Tulsa Flyer",
+          "title": "Osage Nation Congress approves moratorium on data centers",
           "source": "Tulsa Flyer",
           "date": "Dec 15, 2026",
           "summary": "Osage Nation Congress approves moratorium on data centers Tulsa Flyer",
@@ -841,22 +945,26 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin - CNBC",
+          "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
           "source": "CNBC",
           "date": "Dec 15, 2026",
           "summary": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin CNBC",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGRnTWlHR3dxbGhwbjNqV1c0d3piOVpQX1hCOGxGNFVaSXNwbEgtVzVXcjVlamN2cHpLSTZuUk5TQjIxUlc3X2xSMFhtVUlJTDh0ZXAtcVhRblRpMmZPTmxWNnZKRUtWR2xRTFJLejhHdE54NzZuY04tRjNpdzZnOFp3dDU2a05QVlJyQUN6cGljS1FuUENFZ0lKbDJpY29QcmfSAacBQVVfeXFMTjZ3ellBMUl6aGRsSG11LXBJTEJFSHJ0YjI1RVRCME1JTEV6NHZZM3N1Vkc4Y1lWY0NzcWRNM2VsWlE4bVljeHFTUWJ3ZjdHZW5FT2xzOURHRFJ6WnhRN2xZQmZrbFh0VjFCMUgxYVROeHFMclRwTkJ5d2QtVXlHTkVwdXcwVlZUc1pPN09QQjVSVUE5bUJBTG1DZkg1b0Z2WXkwSEJHeEE?oc=5"
-        },
-        {
-          "kind": "Investigative & News",
-          "title": "Column: Did Congress just give a handout to data centers? - The Virginian-Pilot",
-          "source": "The Virginian-Pilot",
-          "date": "Dec 15, 2026",
-          "summary": "Column: Did Congress just give a handout to data centers? The Virginian-Pilot",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUjIwdVdwdU5mUGIxZlh4NTNlU1U5Z3NDNGgtSS1RRXBOcEliOE1GZ2cyT1dIaTc0Z2dvQm1XOXFMYzFnOVRzZHVRWmlrRUVPeHZLeVc3c1Y1VHJUTTFxakV5MzdIRE9XOEUwRkdNcjBZQWViRGxJLVB2eEJfNzg5SU1MR2s3a05SSWxWNTN3eDQ3ZDJoZ1JPM2NYSQ?oc=5"
         }
       ],
       "sampleVotes": [
+        {
+          "member": "Grid Reliability & Data Center Ratepayer Protection",
+          "districtOrState": "119th Congress \u2022 Energy & Commerce Review",
+          "vote": "Foundational Bill",
+          "voteDate": "Sep 19, 2025"
+        },
+        {
+          "member": "HR 3679 \u2014 Small Business Artificial Intelligence Advancement Act",
+          "districtOrState": "Congress.gov (119th)",
+          "vote": "Legislation",
+          "voteDate": "Feb 24, 2026"
+        },
         {
           "member": "An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, C",
           "districtOrState": "Inside Climate News",
@@ -864,20 +972,8 @@
           "voteDate": "Dec 15, 2026"
         },
         {
-          "member": "How will Congress regulate data centers? - WBUR",
+          "member": "How will Congress regulate data centers?",
           "districtOrState": "WBUR",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
-        },
-        {
-          "member": "Osage Nation Congress approves moratorium on data centers - Tulsa Flyer",
-          "districtOrState": "Tulsa Flyer",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
-        },
-        {
-          "member": "Texas data centers could triple state electric grid demand and take up land ",
-          "districtOrState": "CNBC",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         }
@@ -887,8 +983,8 @@
         "stageLabel": "Grid Tariff & Preemption Dispute",
         "activityBars": [
           {
-            "category": "Bills & Rules",
-            "count": 1
+            "category": "Bills & Laws",
+            "count": 2
           },
           {
             "category": "Court Dockets",
@@ -896,24 +992,24 @@
           },
           {
             "category": "Press & Oversight",
-            "count": 6
+            "count": 5
           }
         ],
         "statTiles": [
           {
-            "value": "119th",
-            "label": "Congress Track"
+            "value": "2",
+            "label": "Key Bills"
           },
           {
             "value": "Active",
-            "label": "Agency Review"
+            "label": "Agency Hold"
           },
           {
-            "value": "6",
-            "label": "7-Day Reports"
+            "value": "5",
+            "label": "7-Day Signals"
           }
         ],
-        "bottomLine": "Residential ratepayers in high-growth data-center corridors face rising utility transmission surcharges. This week: An Electric Grid Auction Will Let Data Centers Further Push Up Your Bills, Consumer Advocate Warns."
+        "bottomLine": "Local households in data-center corridors absorb higher monthly electric transmission bills."
       }
     },
     {
@@ -923,25 +1019,49 @@
       "status": "Injunction Active",
       "statusCategory": "injunction",
       "congressAction": {
-        "actor": "Congress & House Oversight",
-        "date": "Dec 15, 2026",
-        "summary": "Committee & oversight tracking: Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation - Politico"
+        "actor": "House & Senate (419\u20134 / Unanimous)",
+        "date": "Dec 4, 2026",
+        "summary": "Congress passed Epstein Files Transparency Act I (427\u20131) and II (419\u20134; Senate Unanimous Consent)."
       },
       "frictionPoint": {
         "actor": "DOJ Redaction Stays & FOIA Litigation",
         "date": "Dec 15, 2026",
-        "summary": "Latest development (The New York Times): \u2018Jeffreyland\u2019: How Epstein Built a Web of Elite Men and Women He Exploited - The New York Times"
+        "summary": "DOJ continues withholding ~2M pages under sweeping redaction claims despite federal court orders."
       },
-      "realWorldImpact": "Survivors and the public await release of roughly 2 million withheld pages, unredacted co-conspirator records, and financial ledgers. This week: Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation.",
-      "keyDocketOrBill": "Justice.gov/epstein & EFTA II",
-      "docketDate": "Tracked Dec 15, 2026",
-      "docketUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1lIRXloZTNIaFNURHhyc2xCbncycHRCSVZFWlRDaVBmOVVXS2RfdlJRMWpiWTRmUG95amtVT1hMMFJpSE80RjZmbl92VVFPRnhJaElQWmxXNmQ0eFFLZXlkdlgxU2ZNc0RMNFBjR1FubWh1TlJOTnl5elhYd2tsTmVyVFlwdTFqTmIzamR6aHRkSFhNWkVOcXRndw?oc=5",
+      "realWorldImpact": "Survivors and the public still await unredacted co-conspirator files, FBI interviews, and bank ledgers. Latest signal: These Documents Are Missing From the Epstein Files.",
+      "keyDocketOrBill": "H.R. 185 (EFTA II) & P.L. 119-38",
+      "docketDate": "Updated Dec 4, 2026",
+      "docketUrl": "https://www.congress.gov/bill/119th-congress/house-bill/185",
+      "foundationalBills": [
+        {
+          "billNumber": "H.R. 185 \u2014 Epstein Files Transparency Act II",
+          "shortTitle": "Epstein Files Transparency Act II",
+          "voteSummary": "Passed House 419\u20134 (Dec 1, 2026) \u2022 Passed Senate by Unanimous Consent (Dec 2, 2026)",
+          "punchline": "Closes DOJ redaction loopholes, mandates release of ~2M withheld pages and co-conspirator names, and authorizes court enforcement.",
+          "latestOfficialAction": "Presented to President.",
+          "actionDate": "Dec 4, 2026",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        {
+          "billNumber": "H.R. 4405 \u2014 Epstein Files Transparency Act (Public Law 119-38)",
+          "shortTitle": "Epstein Files Transparency Act",
+          "voteSummary": "Passed House 427\u20131 (Nov 18, 2025) \u2022 Passed Senate Unanimously & Enacted Nov 19, 2025",
+          "punchline": "Original bipartisan discharge-petition law requiring the Attorney General to publish all unclassified DOJ Epstein records.",
+          "latestOfficialAction": "Became Public Law No: 119-38.",
+          "actionDate": "Nov 19, 2025",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/4405"
+        }
+      ],
       "sources": [
+        "H.R. 185 (Congress.gov)",
         "DOJ Epstein Library",
-        "CourtListener RECAP",
-        "House Oversight"
+        "CourtListener RECAP"
       ],
       "sourceLinks": [
+        {
+          "label": "H.R. 185 (Congress.gov)",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
         {
           "label": "DOJ Epstein Library",
           "url": "https://www.justice.gov/epstein"
@@ -949,40 +1069,28 @@
         {
           "label": "CourtListener RECAP",
           "url": "https://www.courtlistener.com/?q=%22Jeffrey+Epstein%22&type=d"
-        },
-        {
-          "label": "House Oversight",
-          "url": "https://oversightdemocrats.house.gov"
         }
       ],
       "evidenceItems": [
         {
-          "kind": "Investigative & News",
-          "title": "Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation - Politico",
-          "source": "Politico",
-          "date": "Dec 15, 2026",
-          "summary": "Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation Politico",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1lIRXloZTNIaFNURHhyc2xCbncycHRCSVZFWlRDaVBmOVVXS2RfdlJRMWpiWTRmUG95amtVT1hMMFJpSE80RjZmbl92VVFPRnhJaElQWmxXNmQ0eFFLZXlkdlgxU2ZNc0RMNFBjR1FubWh1TlJOTnl5elhYd2tsTmVyVFlwdTFqTmIzamR6aHRkSFhNWkVOcXRndw?oc=5"
+          "kind": "Foundational Bill",
+          "title": "H.R. 185 \u2014 Epstein Files Transparency Act II",
+          "source": "Passed House 419\u20134 (Dec 1, 2026) \u2022 Passed Senate by Unanimous Consent (Dec 2, 2026)",
+          "date": "Dec 4, 2026",
+          "summary": "Closes DOJ redaction loopholes, mandates release of ~2M withheld pages and co-conspirator names, and authorizes court enforcement.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        },
+        {
+          "kind": "Foundational Bill",
+          "title": "H.R. 4405 \u2014 Epstein Files Transparency Act (Public Law 119-38)",
+          "source": "Passed House 427\u20131 (Nov 18, 2025) \u2022 Passed Senate Unanimously & Enacted Nov 19, 2025",
+          "date": "Nov 19, 2025",
+          "summary": "Original bipartisan discharge-petition law requiring the Attorney General to publish all unclassified DOJ Epstein records.",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/4405"
         },
         {
           "kind": "Investigative & News",
-          "title": "\u2018Jeffreyland\u2019: How Epstein Built a Web of Elite Men and Women He Exploited - The New York Times",
-          "source": "The New York Times",
-          "date": "Dec 15, 2026",
-          "summary": "\u2018Jeffreyland\u2019: How Epstein Built a Web of Elite Men and Women He Exploited The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX2xqMmNfdjAyYlRVdzNNOVhhWU5ZdC1Nd2FWeF95WFdEMWhicnM1MDZVeTF3MlV5Z25tRmw0YjZxZjVyRTJfeFVDeW45dmh5bEdVaDRkTExGVUVGeXZ3RU1RQ01vb010Y0Q0Zk0tdHB3dHZ2a09yNUNPTnhmUVNxbzhvYmI?oc=5"
-        },
-        {
-          "kind": "Investigative & News",
-          "title": "Greene suggests Trump is withholding signature on Epstein bill to protect \u2018friends\u2019 - The Hill",
-          "source": "The Hill",
-          "date": "Dec 15, 2026",
-          "summary": "Greene suggests Trump is withholding signature on Epstein bill to protect \u2018friends\u2019 The Hill",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOem16UWtMLUhrRDZFMHVPbWM5Q0FYS2hXWmVvQmZpdkZxd04zdm9FNjBsWU1ZYXdLOHlOYnFqUTFpaGQ3d0xuTERkMjBYdURfeVdmaGc1d1JZcTVuZ0x2V21NcHl5ckVELXJJTURydGlsTDUtR2Ywbkp5UF9MWlVUcTEzak5heE1LT1HSAY8BQVVfeXFMUHdaUHRlSUh3c3pSQVprRjJGaEVobmg5QktYZmJyX1dBYXF1Q3k2RVhRZUU5MzU0NXNLLXV5Y200ZFFsM0dBYm9zNWw2STJtQjBZd1MzWGJqZ2JNQkVBRmItMGl2dzQzbE1qOGNKU0JnbHRncGtMN3FfM1BCcmo5RDJiNEZ1dVdzdnRhOWZXOW8?oc=5"
-        },
-        {
-          "kind": "Investigative & News",
-          "title": "These Documents Are Missing From the Epstein Files - The New York Times",
+          "title": "These Documents Are Missing From the Epstein Files",
           "source": "The New York Times",
           "date": "Dec 15, 2026",
           "summary": "These Documents Are Missing From the Epstein Files The New York Times",
@@ -990,35 +1098,51 @@
         },
         {
           "kind": "Investigative & News",
-          "title": "What Democrats are planning next on the Epstein files - Axios",
-          "source": "Axios",
+          "title": "Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation",
+          "source": "Politico",
           "date": "Dec 15, 2026",
-          "summary": "What Democrats are planning next on the Epstein files Axios",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CelR4c3BWUUE0YXg4Z2I1Z3JlNExrX1R6cElOTHRmTWV6c2w5SVJXWlRWZW1iemRJc3JwS0V0c3h2dkVncnlmNVctUWcwYzRhVVdPRDNCUXhOcHRLRTJFUmpid3h3Y3dQcEtpNEpFUHUzMzNGc1pVdG9B?oc=5"
+          "summary": "Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation Politico",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY1lIRXloZTNIaFNURHhyc2xCbncycHRCSVZFWlRDaVBmOVVXS2RfdlJRMWpiWTRmUG95amtVT1hMMFJpSE80RjZmbl92VVFPRnhJaElQWmxXNmQ0eFFLZXlkdlgxU2ZNc0RMNFBjR1FubWh1TlJOTnl5elhYd2tsTmVyVFlwdTFqTmIzamR6aHRkSFhNWkVOcXRndw?oc=5"
+        },
+        {
+          "kind": "Investigative & News",
+          "title": "\u2018Jeffreyland\u2019: How Epstein Built a Web of Elite Men and Women He Exploited",
+          "source": "The New York Times",
+          "date": "Dec 15, 2026",
+          "summary": "\u2018Jeffreyland\u2019: How Epstein Built a Web of Elite Men and Women He Exploited The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX2xqMmNfdjAyYlRVdzNNOVhhWU5ZdC1Nd2FWeF95WFdEMWhicnM1MDZVeTF3MlV5Z25tRmw0YjZxZjVyRTJfeFVDeW45dmh5bEdVaDRkTExGVUVGeXZ3RU1RQ01vb010Y0Q0Zk0tdHB3dHZ2a09yNUNPTnhmUVNxbzhvYmI?oc=5"
+        },
+        {
+          "kind": "Investigative & News",
+          "title": "Oversight Democrats demand full investigation into Epstein network after new report",
+          "source": "The Hill",
+          "date": "Dec 15, 2026",
+          "summary": "Oversight Democrats demand full investigation into Epstein network after new report The Hill",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVnN1NkFpaVRsUTVmVXFOWThYbFhyUnZ2SDRFREhJODR5cld3YUp5MWtCUmlqdXhLcWRHWVlDVXlPeHNPaVdBa3BkTHdmekUtZkoyand0T21fRXBDbmxtM0pLZklCOUR0TGJjcS04VXVSZERBT3pCYTl6SzNSOG14bnRsZFhDWjJI0gGOAUFVX3lxTE1MVktuRVFGU2VIZkpRQWdJenFCbzBncC1hNE15UDg5NktPVXhLTHNWSW5YdVBwRjZ6RzBSb2JCNFQ0RkJVMmR5RHdRRENOODk4NEVWUW1udzE0ZUMtVUtNNlVlMHpEeS1lT2lvd09qNVowLXZOUG5udlpjLXBZb2d0cER5bVlYMGNNbm1BWFE?oc=5"
         }
       ],
       "sampleVotes": [
         {
-          "member": "Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation ",
+          "member": "H.R. 185 \u2014 Epstein Files Transparency Act II",
+          "districtOrState": "Passed House 419\u20134 (Dec 1, 2026) \u2022 Passed Senate by Unanimous Consent (Dec 2, 2026)",
+          "vote": "Foundational Bill",
+          "voteDate": "Dec 4, 2026"
+        },
+        {
+          "member": "H.R. 4405 \u2014 Epstein Files Transparency Act (Public Law 119-38)",
+          "districtOrState": "Passed House 427\u20131 (Nov 18, 2025) \u2022 Passed Senate Unanimously & Enacted Nov 19, 2025",
+          "vote": "Foundational Bill",
+          "voteDate": "Nov 19, 2025"
+        },
+        {
+          "member": "These Documents Are Missing From the Epstein Files",
+          "districtOrState": "The New York Times",
+          "vote": "Investigative & News",
+          "voteDate": "Dec 15, 2026"
+        },
+        {
+          "member": "Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation",
           "districtOrState": "Politico",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
-        },
-        {
-          "member": "\u2018Jeffreyland\u2019: How Epstein Built a Web of Elite Men and Women He Exploited -",
-          "districtOrState": "The New York Times",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
-        },
-        {
-          "member": "Greene suggests Trump is withholding signature on Epstein bill to protect \u2018f",
-          "districtOrState": "The Hill",
-          "vote": "Investigative & News",
-          "voteDate": "Dec 15, 2026"
-        },
-        {
-          "member": "These Documents Are Missing From the Epstein Files - The New York Times",
-          "districtOrState": "The New York Times",
           "vote": "Investigative & News",
           "voteDate": "Dec 15, 2026"
         }
@@ -1028,8 +1152,8 @@
         "stageLabel": "DOJ Redaction Stays & Unsealing Orders",
         "activityBars": [
           {
-            "category": "Bills & Rules",
-            "count": 1
+            "category": "Bills & Laws",
+            "count": 2
           },
           {
             "category": "Court Dockets",
@@ -1037,24 +1161,24 @@
           },
           {
             "category": "Press & Oversight",
-            "count": 6
+            "count": 5
           }
         ],
         "statTiles": [
           {
-            "value": "119th",
-            "label": "Congress Track"
+            "value": "419\u20134",
+            "label": "House EFTA II Vote"
           },
           {
-            "value": "Active",
-            "label": "Agency Review"
+            "value": "100\u20130*",
+            "label": "Senate Unanimous"
           },
           {
-            "value": "6",
-            "label": "7-Day Reports"
+            "value": "~2M",
+            "label": "Pages Withheld"
           }
         ],
-        "bottomLine": "Survivors and the public await release of roughly 2 million withheld pages, unredacted co-conspirator records, and financial ledgers. This week: Top Oversight Democrat lays out \u2018roadmap\u2019 for ongoing Epstein investigation."
+        "bottomLine": "Survivors and the public still await unredacted co-conspirator files, FBI interviews, and bank ledgers."
       }
     }
   ]
