@@ -4,7 +4,7 @@
 # PURPOSE: Automated Sunday data pipeline that queries Congress.gov, CourtListener,
 #          and investigative news feeds across the 7 civic pillars and outputs
 #          latest-issue.json + numbered archive snapshots.
-# VERSION: 2.2 (Current-Congress bill filter + post-fetch relevance verification)
+# VERSION: 2.3 (Structured infographicData, stage pipeline & dynamic takeaways)
 # ==============================================================================
 
 import html
@@ -28,6 +28,8 @@ PILLAR_CONFIG = [
         "title": "Affordability & Corporate Consolidation",
         "status": "Blocked",
         "statusCategory": "blocked",
+        "stageIndex": 2,
+        "stageLabel": "Stalled in Committee / Veto Threat",
         "keywords": ["price gouging", "junk fee", "antitrust", "grocery", "consolidation", "consumer protection"],
         "strictTerms": ["price gouging", "junk fee", "antitrust", "grocery", "merger", "ftc", "consumer", "monopoly"],
         "courtQuery": '"antitrust" OR "price gouging" OR "Federal Trade Commission"',
@@ -49,6 +51,8 @@ PILLAR_CONFIG = [
         "title": "Corruption & Pay-to-Play Oversight",
         "status": "Subpoena Issued",
         "statusCategory": "subpoena",
+        "stageIndex": 3,
+        "stageLabel": "Subpoenas & FOIA Litigation Active",
         "keywords": ["ethics", "subpoena", "conflict of interest", "procurement", "emoluments", "inspector general", "whistleblower"],
         "strictTerms": ["ethics", "subpoena", "conflict of interest", "emoluments", "inspector general", "whistleblower", "oversight", "corruption", "foia"],
         "courtQuery": '"Freedom of Information Act" AND ("White House" OR "Office of Management and Budget" OR "Department of Justice")',
@@ -70,6 +74,8 @@ PILLAR_CONFIG = [
         "title": "Healthcare Benefit Restoration",
         "status": "Blocked",
         "statusCategory": "blocked",
+        "stageIndex": 3,
+        "stageLabel": "Agency Rulemaking & Senate Hold",
         "keywords": ["medicaid", "medicare", "insulin", "drug price", "aca", "healthcare", "prescription"],
         "strictTerms": ["medicaid", "medicare", "insulin", "drug", "aca", "affordable care", "prescription", "health"],
         "courtQuery": '"Medicaid" OR "Centers for Medicare"',
@@ -90,6 +96,8 @@ PILLAR_CONFIG = [
         "title": "Voting Rights & Election Administration",
         "status": "SCOTUS Pending",
         "statusCategory": "scotus",
+        "stageIndex": 4,
+        "stageLabel": "Pending High Court & Appellate Review",
         "keywords": ["voting rights", "ballot", "election", "voter", "redistricting", "poll"],
         "strictTerms": ["voting", "ballot", "election", "voter", "redistricting", "poll", "suffrage"],
         "courtQuery": '"voting rights" OR "mail ballot" OR "redistricting"',
@@ -110,6 +118,8 @@ PILLAR_CONFIG = [
         "title": "ICE & Immigration Enforcement",
         "status": "Injunction Active",
         "statusCategory": "injunction",
+        "stageIndex": 4,
+        "stageLabel": "Federal Court Injunction & Appeals",
         "keywords": ["immigration", "ice", "detention", "asylum", "birthright", "dhs", "deportation"],
         "strictTerms": ["immigration", "ice", "detention", "asylum", "birthright", "homeland security", "deportation", "border"],
         "courtQuery": '"Immigration and Customs Enforcement" OR "Department of Homeland Security"',
@@ -130,6 +140,8 @@ PILLAR_CONFIG = [
         "title": "AI & Data Centers",
         "status": "Blocked",
         "statusCategory": "blocked",
+        "stageIndex": 2,
+        "stageLabel": "Grid Tariff & Preemption Dispute",
         "keywords": ["artificial intelligence", "data center", "grid", "ferc", "electricity", "ratepayer"],
         "strictTerms": ["artificial intelligence", "data center", "grid", "ferc", "electricity", "ratepayer", "energy"],
         "courtQuery": '"Federal Energy Regulatory Commission" OR "data center"',
@@ -150,6 +162,8 @@ PILLAR_CONFIG = [
         "title": "Epstein Files & Transparency",
         "status": "Injunction Active",
         "statusCategory": "injunction",
+        "stageIndex": 4,
+        "stageLabel": "DOJ Redaction Stays & Unsealing Orders",
         "keywords": ["epstein", "maxwell", "epstein files", "child trafficking"],
         "strictTerms": ["epstein", "maxwell"],
         "courtQuery": '"Jeffrey Epstein" OR "Epstein Files" OR "Ghislaine Maxwell"',
@@ -178,7 +192,7 @@ def clean_html(raw: str) -> str:
 
 
 def fetch_json(url: str, headers: dict | None = None) -> dict:
-    req = urllib.request.Request(url, headers=headers or {"User-Agent": "PoliticalPulseBot/2.2"})
+    req = urllib.request.Request(url, headers=headers or {"User-Agent": "PoliticalPulseBot/2.3"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
@@ -191,7 +205,6 @@ def matches_strict_terms(text: str, terms: list[str]) -> bool:
 def fetch_recent_congress_bills() -> list[dict]:
     if not CONGRESS_API_KEY:
         return []
-    # Query the current 119th Congress directly so old 117th/118th bills never appear
     since = (datetime.now(timezone.utc) - timedelta(days=21)).strftime("%Y-%m-%dT00:00:00Z")
     url = f"https://api.congress.gov/v3/bill/119?fromDateTime={since}&sort=updateDate+desc&limit=100&api_key={CONGRESS_API_KEY}"
     try:
@@ -210,12 +223,12 @@ def fetch_courtlistener_dockets(query: str, strict_terms: list[str]) -> list[dic
     url = f"https://www.courtlistener.com/api/rest/v4/search/?q={encoded}&type=d&order_by=dateFiled+desc"
     headers = {
         "Authorization": f"Token {COURTLISTENER_TOKEN}",
-        "User-Agent": "PoliticalPulseBot/2.2",
+        "User-Agent": "PoliticalPulseBot/2.3",
     }
     try:
-        time.sleep(13)  # Respects 5 requests/minute free tier
+        time.sleep(13)
         data = fetch_json(url, headers=headers)
-        raw_results = data.get("results", [])[:12]
+        raw_results = data.get("results", [])[:15]
         verified = []
         for item in raw_results:
             blob = " ".join([
@@ -225,7 +238,7 @@ def fetch_courtlistener_dockets(query: str, strict_terms: list[str]) -> list[dic
             ])
             if matches_strict_terms(blob, strict_terms):
                 verified.append(item)
-            if len(verified) >= 4:
+            if len(verified) >= 5:
                 break
         return verified
     except Exception as e:
@@ -237,12 +250,12 @@ def fetch_google_news_rss(query: str, strict_terms: list[str]) -> list[dict]:
     encoded = urllib.parse.quote(f"{query} when:7d")
     url = f"https://news.google.com/rss/search?q={encoded}&hl=en-US&gl=US&ceid=US:en"
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "PoliticalPulseBot/2.2"})
+        req = urllib.request.Request(url, headers={"User-Agent": "PoliticalPulseBot/2.3"})
         with urllib.request.urlopen(req, timeout=15) as resp:
             xml_bytes = resp.read()
         root = ET.fromstring(xml_bytes)
         items = []
-        for item in root.findall("./channel/item")[:10]:
+        for item in root.findall("./channel/item")[:12]:
             raw_title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
             pub_date = (item.findtext("pubDate") or "").strip()
@@ -261,7 +274,7 @@ def fetch_google_news_rss(query: str, strict_terms: list[str]) -> list[dict]:
                 "source": source,
                 "summary": desc if len(desc) > 25 else f"Reported by {source} — click Open Primary Source to read full investigative coverage.",
             })
-            if len(items) >= 5:
+            if len(items) >= 6:
                 break
         return items
     except Exception as e:
@@ -296,6 +309,12 @@ def congress_bill_url(bill: dict) -> str:
     return f"https://www.congress.gov/bill/{congress}th-congress/{type_slug}/{num}"
 
 
+def clean_headline_for_takeaway(headline: str) -> str:
+    # Strip trailing " - Outlet Name" from Google News titles
+    parts = headline.rsplit(" - ", 1)
+    return parts[0].strip() if len(parts) == 2 else headline.strip()
+
+
 def build_edition() -> dict:
     now_et = datetime.now(timezone.utc) - timedelta(hours=5)
     publish_date = now_et.strftime("%B %-d, %Y")
@@ -317,12 +336,11 @@ def build_edition() -> dict:
     scotus_count = 0
 
     for cfg in PILLAR_CONFIG:
-        matched_bill = None
-        for bill in recent_bills:
-            title_lower = (bill.get("title") or "").lower()
-            if any(kw in title_lower for kw in cfg["keywords"]):
-                matched_bill = bill
-                break
+        matched_bills = [
+            b for b in recent_bills
+            if any(kw in (b.get("title") or "").lower() for kw in cfg["keywords"])
+        ]
+        matched_bill = matched_bills[0] if matched_bills else None
 
         news_items = fetch_google_news_rss(cfg["newsQuery"], cfg["strictTerms"])
         docket_hits = fetch_courtlistener_dockets(cfg["courtQuery"], cfg["strictTerms"])
@@ -334,7 +352,7 @@ def build_edition() -> dict:
             latest_action = matched_bill.get("latestAction", {})
             action_text = latest_action.get("text") or matched_bill.get("title", "")
             action_date = format_short_date(latest_action.get("actionDate", ""), short_today)
-            congress_summary = f"{bill_type} {bill_num}: {action_text}"
+            congress_summary = f"{bill_type} {bill_num} ({matched_bill.get('title', '')}): {action_text}"
             docket_label = f"{bill_type} {bill_num}"
             docket_date = f"Updated {action_date}"
             docket_url = congress_bill_url(matched_bill)
@@ -368,23 +386,31 @@ def build_edition() -> dict:
             friction_summary = "Executive agency review, redaction disputes, and court stays continue to slow implementation."
             friction_date = short_today
 
+        # Synthesize a dynamic bottom-line takeaway from this week's top signal
+        if news_items:
+            clean_lead = clean_headline_for_takeaway(news_items[0]["title"])
+            dynamic_impact = f"{cfg['defaultImpact']} This week: {clean_lead}."
+        else:
+            dynamic_impact = cfg["defaultImpact"]
+
         if cfg["statusCategory"] == "injunction":
             injunctions_count += 1
         elif cfg["statusCategory"] == "scotus":
             scotus_count += 1
 
         records = []
-        if matched_bill:
+        for b in matched_bills[:2]:
+            b_date = format_short_date(b.get("latestAction", {}).get("actionDate", ""), short_today)
             records.append({
                 "kind": "Legislation",
-                "title": f"{matched_bill.get('type', 'Bill')} {matched_bill.get('number', '')} — {matched_bill.get('title', '')}",
-                "source": "Congress.gov",
-                "date": action_date,
-                "summary": matched_bill.get("latestAction", {}).get("text", "Active 119th Congress measure."),
-                "url": congress_bill_url(matched_bill),
+                "title": f"{b.get('type', 'Bill')} {b.get('number', '')} — {b.get('title', '')}",
+                "source": "Congress.gov (119th)",
+                "date": b_date,
+                "summary": b.get("latestAction", {}).get("text", "Active 119th Congress measure."),
+                "url": congress_bill_url(b),
             })
 
-        for case in docket_hits[:2]:
+        for case in docket_hits[:3]:
             c_name = case.get("caseName", "Federal Court Docket")
             c_no = case.get("docketNumber", "")
             c_court = case.get("court", "Federal Court")
@@ -400,7 +426,7 @@ def build_edition() -> dict:
                 "url": c_url,
             })
 
-        for item in news_items[:4]:
+        for item in news_items[:5]:
             records.append({
                 "kind": "Investigative & News",
                 "title": item["title"],
@@ -420,6 +446,30 @@ def build_edition() -> dict:
             for r in records[:4]
         ]
 
+        # Build structured infographic data for Swift Charts & Bento stat cards
+        bill_stat = str(len(matched_bills)) if matched_bills else "119th"
+        bill_sub = "Active Bills" if matched_bills else "Congress Track"
+        docket_stat = str(len(docket_hits)) if docket_hits else "Active"
+        docket_sub = "Court Dockets" if docket_hits else "Agency Review"
+        report_stat = str(len(news_items))
+        report_sub = "7-Day Reports"
+
+        infographic_data = {
+            "stageIndex": cfg["stageIndex"],
+            "stageLabel": cfg["stageLabel"],
+            "activityBars": [
+                {"category": "Bills & Rules", "count": max(len(matched_bills), 1)},
+                {"category": "Court Dockets", "count": len(docket_hits)},
+                {"category": "Press & Oversight", "count": len(news_items)},
+            ],
+            "statTiles": [
+                {"value": bill_stat, "label": bill_sub},
+                {"value": docket_stat, "label": docket_sub},
+                {"value": report_stat, "label": report_sub},
+            ],
+            "bottomLine": dynamic_impact,
+        }
+
         pillars_out.append({
             "id": cfg["id"],
             "number": cfg["number"],
@@ -436,7 +486,7 @@ def build_edition() -> dict:
                 "date": friction_date,
                 "summary": friction_summary,
             },
-            "realWorldImpact": cfg["defaultImpact"],
+            "realWorldImpact": dynamic_impact,
             "keyDocketOrBill": docket_label,
             "docketDate": docket_date,
             "docketUrl": docket_url,
@@ -444,6 +494,7 @@ def build_edition() -> dict:
             "sourceLinks": cfg["sources"],
             "evidenceItems": records,
             "sampleVotes": votes,
+            "infographicData": infographic_data,
         })
 
     return {
