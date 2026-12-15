@@ -1,0 +1,37 @@
+name: Weekly Political Pulse Briefing
+
+on:
+  schedule:
+    # Runs every Sunday at 6:00 AM Eastern Time (handles EST/EDT automatically)
+    - cron: '0 6 * * 0'
+      timezone: 'America/New_York'
+  workflow_dispatch: # Enables the manual "Run workflow" button in GitHub Actions
+
+permissions:
+  contents: write
+
+jobs:
+  build-briefing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate weekly issue JSON
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+          COURTLISTENER_API_TOKEN: ${{ secrets.COURTLISTENER_API_TOKEN }}
+        run: python scripts/build_weekly_issue.py
+
+      - name: Commit and push latest-issue.json
+        run: |
+          git config user.name "Political Pulse Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add latest-issue.json archive/
+          git diff --staged --quiet || git commit -m "Update weekly briefing $(date -u +'%Y-%m-%d')"
+          git push
