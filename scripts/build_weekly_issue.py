@@ -5,7 +5,7 @@
 #          and investigative news feeds across the 7 civic pillars, anchors
 #          foundational bills with verified roll-call tallies, and synthesizes
 #          punchline-density one-liners for the macOS app.
-# VERSION: 2.4 (Punchline one-liners + Foundational Bills + Live Status)
+# VERSION: 2.4.1 (Fix KeyError on shortTitle + defensive .get() lookups)
 # ==============================================================================
 
 import html
@@ -84,6 +84,7 @@ PILLAR_CONFIG = [
                 "type": "hr",
                 "number": "1",
                 "billNumber": "Executive Ethics & Inspector General Protections",
+                "shortTitle": "Executive Ethics & Inspector General Protections",
                 "voteSummary": "Oversight Subpoenas & Federal FOIA Enforcement",
                 "punchline": "Requires public disclosure of White House ethics waivers, foreign payments, and IG removal justifications.",
                 "url": "https://oversightdemocrats.house.gov/news",
@@ -119,6 +120,7 @@ PILLAR_CONFIG = [
                 "type": "hr",
                 "number": "1492",
                 "billNumber": "Medicare Drug Price & ACA Subsidy Protection Acts",
+                "shortTitle": "Medicare Drug Price & ACA Subsidy Protection Acts",
                 "voteSummary": "119th Congress • Pending Senate Floor Action",
                 "punchline": "Extends enhanced ACA premium tax credits and expands Medicare drug price negotiation caps.",
                 "url": "https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%2C%22search%22%3A%22Medicare%20drug%20price%22%7D",
@@ -154,6 +156,7 @@ PILLAR_CONFIG = [
                 "type": "hr",
                 "number": "14",
                 "billNumber": "H.R. 14 — John R. Lewis Voting Rights Advancement Act",
+                "shortTitle": "John R. Lewis Voting Rights Advancement Act",
                 "voteSummary": "119th Congress • House Judiciary Referral",
                 "punchline": "Restores federal preclearance for states with repeated voting discrimination and protects mail-ballot access.",
                 "url": "https://www.congress.gov/bill/119th-congress/house-bill/14",
@@ -189,6 +192,7 @@ PILLAR_CONFIG = [
                 "type": "hr",
                 "number": "29",
                 "billNumber": "DHS Detention Oversight & Due Process Litigation",
+                "shortTitle": "DHS Detention Oversight & Due Process Litigation",
                 "voteSummary": "Active Federal Injunctions • Circuit Court Review",
                 "punchline": "Enforces constitutional due-process hearings, birthright citizenship protections, and detention facility inspections.",
                 "url": "https://www.courtlistener.com/?q=%22Immigration+and+Customs+Enforcement%22&type=d",
@@ -224,6 +228,7 @@ PILLAR_CONFIG = [
                 "type": "hr",
                 "number": "1047",
                 "billNumber": "Grid Reliability & Data Center Ratepayer Protection",
+                "shortTitle": "Grid Reliability & Data Center Ratepayer Protection",
                 "voteSummary": "119th Congress • Energy & Commerce Review",
                 "punchline": "Shields residential electric customers from subsidizing dedicated transmission lines for hyperscale AI campuses.",
                 "url": "https://www.ferc.gov/news-events/news",
@@ -259,6 +264,7 @@ PILLAR_CONFIG = [
                 "type": "hr",
                 "number": "185",
                 "billNumber": "H.R. 185 — Epstein Files Transparency Act II",
+                "shortTitle": "Epstein Files Transparency Act II",
                 "voteSummary": "Passed House 419–4 (Dec 1, 2026) • Passed Senate by Unanimous Consent (Dec 2, 2026)",
                 "punchline": "Closes DOJ redaction loopholes, mandates release of ~2M withheld pages and co-conspirator names, and authorizes court enforcement.",
                 "url": "https://www.congress.gov/bill/119th-congress/house-bill/185",
@@ -268,6 +274,7 @@ PILLAR_CONFIG = [
                 "type": "hr",
                 "number": "4405",
                 "billNumber": "H.R. 4405 — Epstein Files Transparency Act (Public Law 119-38)",
+                "shortTitle": "Epstein Files Transparency Act",
                 "voteSummary": "Passed House 427–1 (Nov 18, 2025) • Passed Senate Unanimously & Enacted Nov 19, 2025",
                 "punchline": "Original bipartisan discharge-petition law requiring the Attorney General to publish all unclassified DOJ Epstein records.",
                 "url": "https://www.congress.gov/bill/119th-congress/house-bill/4405",
@@ -292,7 +299,7 @@ def clean_html(raw: str) -> str:
 
 
 def fetch_json(url: str, headers: dict | None = None) -> dict:
-    req = urllib.request.Request(url, headers=headers or {"User-Agent": "PoliticalPulseBot/2.4"})
+    req = urllib.request.Request(url, headers=headers or {"User-Agent": "PoliticalPulseBot/2.4.1"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
@@ -335,7 +342,7 @@ def fetch_courtlistener_dockets(query: str, strict_terms: list[str]) -> list[dic
     url = f"https://www.courtlistener.com/api/rest/v4/search/?q={encoded}&type=d&order_by=dateFiled+desc"
     headers = {
         "Authorization": f"Token {COURTLISTENER_TOKEN}",
-        "User-Agent": "PoliticalPulseBot/2.4",
+        "User-Agent": "PoliticalPulseBot/2.4.1",
     }
     try:
         time.sleep(13)
@@ -362,7 +369,7 @@ def fetch_google_news_rss(query: str, strict_terms: list[str]) -> list[dict]:
     encoded = urllib.parse.quote(f"{query} when:7d")
     url = f"https://news.google.com/rss/search?q={encoded}&hl=en-US&gl=US&ceid=US:en"
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "PoliticalPulseBot/2.4"})
+        req = urllib.request.Request(url, headers={"User-Agent": "PoliticalPulseBot/2.4.1"})
         with urllib.request.urlopen(req, timeout=15) as resp:
             xml_bytes = resp.read()
         root = ET.fromstring(xml_bytes)
@@ -459,7 +466,8 @@ def build_edition() -> dict:
         # Enrich foundational bills with live Congress.gov latestAction when available
         resolved_foundational = []
         for fb in cfg.get("foundationalBills", []):
-            live_bill = fetch_bill_live_status(fb["congress"], fb["type"], fb["number"])
+            bill_num = fb.get("billNumber", "Key Legislation")
+            live_bill = fetch_bill_live_status(fb.get("congress", 119), fb.get("type", "hr"), str(fb.get("number", "")))
             live_action_text = None
             live_action_date = short_today
             if live_bill:
@@ -467,13 +475,13 @@ def build_edition() -> dict:
                 live_action_text = la.get("text")
                 live_action_date = format_short_date(la.get("actionDate", ""), short_today)
             resolved_foundational.append({
-                "billNumber": fb["billNumber"],
-                "shortTitle": fb["shortTitle"],
-                "voteSummary": fb["voteSummary"],
-                "punchline": fb["punchline"],
-                "latestOfficialAction": live_action_text or fb["voteSummary"],
+                "billNumber": bill_num,
+                "shortTitle": fb.get("shortTitle") or bill_num,
+                "voteSummary": fb.get("voteSummary", "119th Congress"),
+                "punchline": fb.get("punchline", cfg["congressPunchline"]),
+                "latestOfficialAction": live_action_text or fb.get("voteSummary", "Active measure"),
                 "actionDate": live_action_date,
-                "url": fb["url"],
+                "url": fb.get("url", cfg["defaultUrl"]),
             })
 
         # Keep top-level card copy punchy and scannable (1–2 crisp sentences max)
@@ -504,7 +512,7 @@ def build_edition() -> dict:
             friction_summary = cfg["frictionPunchline"]
             friction_date = short_today
 
-        # Punchline-density Bottom Line (no long RSS headline concatenations)
+        # Punchline-density Bottom Line
         bottom_line_punchline = cfg["impactPunchline"]
         if news_items:
             signal = concise_headline(news_items[0]["title"], max_len=95)
@@ -517,7 +525,6 @@ def build_edition() -> dict:
             scotus_count += 1
 
         records = []
-        # Pin foundational bills first in the evidence list
         for fb in resolved_foundational:
             records.append({
                 "kind": "Foundational Bill",
@@ -575,7 +582,6 @@ def build_edition() -> dict:
             for r in records[:4]
         ]
 
-        # Tailor Bento Stat Tiles (highlight landmark vote margins when present)
         if cfg["id"] == "epstein-transparency":
             tile_1 = {"value": "419–4", "label": "House EFTA II Vote"}
             tile_2 = {"value": "100–0*", "label": "Senate Unanimous"}
