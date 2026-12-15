@@ -1,3 +1,12 @@
+# ==============================================================================
+# FILE: .github/workflows/weekly-briefing.yml
+# PROJECT: Political Pulse (https://github.com/zoomexperts/polticial_pulse)
+# PURPOSE: GitHub Actions cron workflow that runs scripts/build_weekly_issue.py
+#          every Sunday at 6:00 AM Eastern Time (and on manual dispatch) and
+#          commits the updated latest-issue.json back to the repository.
+# VERSION: 2.0
+# ==============================================================================
+
 name: Weekly Political Pulse Briefing
 
 on:
