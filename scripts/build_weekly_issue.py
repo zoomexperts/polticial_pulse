@@ -4,7 +4,7 @@
 # PURPOSE: Automated Sunday data pipeline that queries Congress.gov, CourtListener,
 #          and investigative news feeds across the 7 civic pillars and outputs
 #          latest-issue.json + numbered archive snapshots.
-# VERSION: 2.0 (Exact-phrase Epstein/Corruption filtering + Deep Evidence links)
+# VERSION: 2.2 (Current-Congress bill filter + post-fetch relevance verification)
 # ==============================================================================
 
 import html
@@ -29,7 +29,8 @@ PILLAR_CONFIG = [
         "status": "Blocked",
         "statusCategory": "blocked",
         "keywords": ["price gouging", "junk fee", "antitrust", "grocery", "consolidation", "consumer protection"],
-        "courtQuery": '"antitrust" OR "price gouging" OR "FTC"',
+        "strictTerms": ["price gouging", "junk fee", "antitrust", "grocery", "merger", "ftc", "consumer", "monopoly"],
+        "courtQuery": '"antitrust" OR "price gouging" OR "Federal Trade Commission"',
         "newsQuery": '"price gouging" OR "junk fees" OR antitrust congress',
         "defaultActor": "House Oversight & Commerce",
         "defaultFrictionActor": "OMB & Executive Veto Threat",
@@ -49,7 +50,8 @@ PILLAR_CONFIG = [
         "status": "Subpoena Issued",
         "statusCategory": "subpoena",
         "keywords": ["ethics", "subpoena", "conflict of interest", "procurement", "emoluments", "inspector general", "whistleblower"],
-        "courtQuery": '"FOIA" AND ("White House" OR "Office of Management and Budget" OR "Department of Justice")',
+        "strictTerms": ["ethics", "subpoena", "conflict of interest", "emoluments", "inspector general", "whistleblower", "oversight", "corruption", "foia"],
+        "courtQuery": '"Freedom of Information Act" AND ("White House" OR "Office of Management and Budget" OR "Department of Justice")',
         "newsQuery": '"oversight" ("corruption" OR "conflict of interest" OR "subpoena" OR "pay-to-play") administration',
         "defaultActor": "House Judiciary & Oversight",
         "defaultFrictionActor": "DOJ & Executive Privilege Resistance",
@@ -69,6 +71,7 @@ PILLAR_CONFIG = [
         "status": "Blocked",
         "statusCategory": "blocked",
         "keywords": ["medicaid", "medicare", "insulin", "drug price", "aca", "healthcare", "prescription"],
+        "strictTerms": ["medicaid", "medicare", "insulin", "drug", "aca", "affordable care", "prescription", "health"],
         "courtQuery": '"Medicaid" OR "Centers for Medicare"',
         "newsQuery": 'congress ("Medicaid" OR "Medicare" OR "drug prices" OR "ACA")',
         "defaultActor": "House Energy & Commerce",
@@ -88,7 +91,8 @@ PILLAR_CONFIG = [
         "status": "SCOTUS Pending",
         "statusCategory": "scotus",
         "keywords": ["voting rights", "ballot", "election", "voter", "redistricting", "poll"],
-        "courtQuery": '"voting" OR "ballot" OR "redistricting"',
+        "strictTerms": ["voting", "ballot", "election", "voter", "redistricting", "poll", "suffrage"],
+        "courtQuery": '"voting rights" OR "mail ballot" OR "redistricting"',
         "newsQuery": '("Supreme Court" OR "federal court") ("voting rights" OR "mail ballot" OR "redistricting")',
         "defaultActor": "House & Senate Judiciary",
         "defaultFrictionActor": "SCOTUS Shadow Docket & State Suits",
@@ -107,6 +111,7 @@ PILLAR_CONFIG = [
         "status": "Injunction Active",
         "statusCategory": "injunction",
         "keywords": ["immigration", "ice", "detention", "asylum", "birthright", "dhs", "deportation"],
+        "strictTerms": ["immigration", "ice", "detention", "asylum", "birthright", "homeland security", "deportation", "border"],
         "courtQuery": '"Immigration and Customs Enforcement" OR "Department of Homeland Security"',
         "newsQuery": 'federal court ("ICE" OR "immigration enforcement" OR "asylum") injunction OR ruling',
         "defaultActor": "House Appropriations & Oversight",
@@ -126,6 +131,7 @@ PILLAR_CONFIG = [
         "status": "Blocked",
         "statusCategory": "blocked",
         "keywords": ["artificial intelligence", "data center", "grid", "ferc", "electricity", "ratepayer"],
+        "strictTerms": ["artificial intelligence", "data center", "grid", "ferc", "electricity", "ratepayer", "energy"],
         "courtQuery": '"Federal Energy Regulatory Commission" OR "data center"',
         "newsQuery": '("AI data center" OR "data centers") ("electric grid" OR "FERC" OR "ratepayers" OR congress)',
         "defaultActor": "House Science & Energy Committees",
@@ -144,8 +150,9 @@ PILLAR_CONFIG = [
         "title": "Epstein Files & Transparency",
         "status": "Injunction Active",
         "statusCategory": "injunction",
-        "keywords": ["epstein", "unseal", "foia", "transparency", "maxwell"],
-        "courtQuery": '"Jeffrey Epstein" OR "Epstein Files Transparency" OR "Ghislaine Maxwell"',
+        "keywords": ["epstein", "maxwell", "epstein files", "child trafficking"],
+        "strictTerms": ["epstein", "maxwell"],
+        "courtQuery": '"Jeffrey Epstein" OR "Epstein Files" OR "Ghislaine Maxwell"',
         "newsQuery": '"Jeffrey Epstein" ("files" OR "DOJ" OR "Transparency Act" OR "unsealed" OR "House Oversight")',
         "defaultActor": "Congress & House Oversight",
         "defaultFrictionActor": "DOJ Redaction Stays & FOIA Litigation",
@@ -171,52 +178,71 @@ def clean_html(raw: str) -> str:
 
 
 def fetch_json(url: str, headers: dict | None = None) -> dict:
-    req = urllib.request.Request(url, headers=headers or {"User-Agent": "PoliticalPulseBot/2.0"})
+    req = urllib.request.Request(url, headers=headers or {"User-Agent": "PoliticalPulseBot/2.2"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         return json.loads(resp.read().decode("utf-8"))
+
+
+def matches_strict_terms(text: str, terms: list[str]) -> bool:
+    haystack = (text or "").lower()
+    return any(term.lower() in haystack for term in terms)
 
 
 def fetch_recent_congress_bills() -> list[dict]:
     if not CONGRESS_API_KEY:
         return []
-    since = (datetime.now(timezone.utc) - timedelta(days=10)).strftime("%Y-%m-%dT00:00:00Z")
-    url = f"https://api.congress.gov/v3/bill?fromDateTime={since}&limit=80&api_key={CONGRESS_API_KEY}"
+    # Query the current 119th Congress directly so old 117th/118th bills never appear
+    since = (datetime.now(timezone.utc) - timedelta(days=21)).strftime("%Y-%m-%dT00:00:00Z")
+    url = f"https://api.congress.gov/v3/bill/119?fromDateTime={since}&sort=updateDate+desc&limit=100&api_key={CONGRESS_API_KEY}"
     try:
         data = fetch_json(url)
-        return data.get("bills", [])
+        bills = data.get("bills", [])
+        return [b for b in bills if int(b.get("congress", 0)) >= 119]
     except Exception as e:
         print(f"Congress.gov fetch warning: {e}")
         return []
 
 
-def fetch_courtlistener_dockets(query: str) -> list[dict]:
+def fetch_courtlistener_dockets(query: str, strict_terms: list[str]) -> list[dict]:
     if not COURTLISTENER_TOKEN:
         return []
     encoded = urllib.parse.quote(query)
     url = f"https://www.courtlistener.com/api/rest/v4/search/?q={encoded}&type=d&order_by=dateFiled+desc"
     headers = {
         "Authorization": f"Token {COURTLISTENER_TOKEN}",
-        "User-Agent": "PoliticalPulseBot/2.0",
+        "User-Agent": "PoliticalPulseBot/2.2",
     }
     try:
         time.sleep(13)  # Respects 5 requests/minute free tier
         data = fetch_json(url, headers=headers)
-        return data.get("results", [])[:4]
+        raw_results = data.get("results", [])[:12]
+        verified = []
+        for item in raw_results:
+            blob = " ".join([
+                str(item.get("caseName", "")),
+                str(item.get("suitNature", "")),
+                str(item.get("snippet", "")),
+            ])
+            if matches_strict_terms(blob, strict_terms):
+                verified.append(item)
+            if len(verified) >= 4:
+                break
+        return verified
     except Exception as e:
         print(f"CourtListener fetch warning: {e}")
         return []
 
 
-def fetch_google_news_rss(query: str) -> list[dict]:
+def fetch_google_news_rss(query: str, strict_terms: list[str]) -> list[dict]:
     encoded = urllib.parse.quote(f"{query} when:7d")
     url = f"https://news.google.com/rss/search?q={encoded}&hl=en-US&gl=US&ceid=US:en"
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "PoliticalPulseBot/2.0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "PoliticalPulseBot/2.2"})
         with urllib.request.urlopen(req, timeout=15) as resp:
             xml_bytes = resp.read()
         root = ET.fromstring(xml_bytes)
         items = []
-        for item in root.findall("./channel/item")[:5]:
+        for item in root.findall("./channel/item")[:10]:
             raw_title = (item.findtext("title") or "").strip()
             link = (item.findtext("link") or "").strip()
             pub_date = (item.findtext("pubDate") or "").strip()
@@ -226,6 +252,8 @@ def fetch_google_news_rss(query: str) -> list[dict]:
             desc = clean_html(item.findtext("description") or "")
             if desc.startswith(raw_title):
                 desc = desc[len(raw_title):].strip(" -–—")
+            if not matches_strict_terms(f"{raw_title} {desc}", strict_terms):
+                continue
             items.append({
                 "title": raw_title,
                 "url": link or source_url,
@@ -233,6 +261,8 @@ def fetch_google_news_rss(query: str) -> list[dict]:
                 "source": source,
                 "summary": desc if len(desc) > 25 else f"Reported by {source} — click Open Primary Source to read full investigative coverage.",
             })
+            if len(items) >= 5:
+                break
         return items
     except Exception as e:
         print(f"News RSS warning: {e}")
@@ -294,8 +324,8 @@ def build_edition() -> dict:
                 matched_bill = bill
                 break
 
-        news_items = fetch_google_news_rss(cfg["newsQuery"])
-        docket_hits = fetch_courtlistener_dockets(cfg["courtQuery"])
+        news_items = fetch_google_news_rss(cfg["newsQuery"], cfg["strictTerms"])
+        docket_hits = fetch_courtlistener_dockets(cfg["courtQuery"], cfg["strictTerms"])
 
         if matched_bill:
             bills_count += 1
@@ -350,7 +380,7 @@ def build_edition() -> dict:
                 "title": f"{matched_bill.get('type', 'Bill')} {matched_bill.get('number', '')} — {matched_bill.get('title', '')}",
                 "source": "Congress.gov",
                 "date": action_date,
-                "summary": matched_bill.get("latestAction", {}).get("text", "Active congressional measure."),
+                "summary": matched_bill.get("latestAction", {}).get("text", "Active 119th Congress measure."),
                 "url": congress_bill_url(matched_bill),
             })
 
