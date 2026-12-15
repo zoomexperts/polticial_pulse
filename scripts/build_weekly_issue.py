@@ -1,5 +1,16 @@
+# ==============================================================================
+# FILE: scripts/build_weekly_issue.py
+# PROJECT: Political Pulse (https://github.com/zoomexperts/polticial_pulse)
+# PURPOSE: Automated Sunday data pipeline that queries Congress.gov, CourtListener,
+#          and investigative news feeds across the 7 civic pillars and outputs
+#          latest-issue.json + numbered archive snapshots.
+# VERSION: 2.0 (Exact-phrase Epstein/Corruption filtering + Deep Evidence links)
+# ==============================================================================
+
+import html
 import json
 import os
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -18,12 +29,18 @@ PILLAR_CONFIG = [
         "status": "Blocked",
         "statusCategory": "blocked",
         "keywords": ["price gouging", "junk fee", "antitrust", "grocery", "consolidation", "consumer protection"],
-        "newsQuery": "congress price gouging OR antitrust OR junk fees",
+        "courtQuery": '"antitrust" OR "price gouging" OR "FTC"',
+        "newsQuery": '"price gouging" OR "junk fees" OR antitrust congress',
         "defaultActor": "House Oversight & Commerce",
         "defaultFrictionActor": "OMB & Executive Veto Threat",
         "defaultImpact": "Households remain exposed to elevated corporate surcharges and concentrated consumer pricing.",
         "defaultDocket": "Congress.gov Active Tracker",
-        "sources": ["Congress.gov", "Clerk.House.gov", "FTC.gov"],
+        "defaultUrl": "https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%7D",
+        "sources": [
+            {"label": "Congress.gov", "url": "https://www.congress.gov"},
+            {"label": "Clerk.House.gov", "url": "https://clerk.house.gov/Votes"},
+            {"label": "FTC.gov", "url": "https://www.ftc.gov/news-events/news/press-releases"},
+        ],
     },
     {
         "id": "corruption",
@@ -31,13 +48,19 @@ PILLAR_CONFIG = [
         "title": "Corruption & Pay-to-Play Oversight",
         "status": "Subpoena Issued",
         "statusCategory": "subpoena",
-        "keywords": ["ethics", "subpoena", "conflict of interest", "procurement", "emoluments", "inspector general"],
-        "newsQuery": "administration corruption OR ethics investigation OR oversight subpoena",
+        "keywords": ["ethics", "subpoena", "conflict of interest", "procurement", "emoluments", "inspector general", "whistleblower"],
+        "courtQuery": '"FOIA" AND ("White House" OR "Office of Management and Budget" OR "Department of Justice")',
+        "newsQuery": '"oversight" ("corruption" OR "conflict of interest" OR "subpoena" OR "pay-to-play") administration',
         "defaultActor": "House Judiciary & Oversight",
-        "defaultFrictionActor": "DOJ & Agency Stonewalling",
-        "defaultImpact": "Sole-source federal contracts and executive ethics waivers remain shielded from full public audit.",
-        "defaultDocket": "House Oversight Inquiry",
-        "sources": ["House Oversight", "American Oversight", "Reuters / AP"],
+        "defaultFrictionActor": "DOJ & Executive Privilege Resistance",
+        "defaultImpact": "Sole-source federal contracts, donor-linked regulatory decisions, and ethics waivers face delayed public accountability.",
+        "defaultDocket": "House Oversight & FOIA Tracker",
+        "defaultUrl": "https://oversightdemocrats.house.gov/news",
+        "sources": [
+            {"label": "House Oversight", "url": "https://oversightdemocrats.house.gov/news"},
+            {"label": "American Oversight", "url": "https://www.americanoversight.org/litigation"},
+            {"label": "Congress.gov", "url": "https://www.congress.gov"},
+        ],
     },
     {
         "id": "healthcare",
@@ -45,13 +68,18 @@ PILLAR_CONFIG = [
         "title": "Healthcare Benefit Restoration",
         "status": "Blocked",
         "statusCategory": "blocked",
-        "keywords": ["medicaid", "medicare", "insulin", "drug price", "aca", "healthcare"],
-        "newsQuery": "congress medicaid OR medicare drug prices OR healthcare",
+        "keywords": ["medicaid", "medicare", "insulin", "drug price", "aca", "healthcare", "prescription"],
+        "courtQuery": '"Medicaid" OR "Centers for Medicare"',
+        "newsQuery": 'congress ("Medicaid" OR "Medicare" OR "drug prices" OR "ACA")',
         "defaultActor": "House Energy & Commerce",
         "defaultFrictionActor": "HHS / CMS Administrative Delays",
-        "defaultImpact": "Eligible patients face ongoing coverage redetermination hurdles and higher out-of-pocket drug costs.",
+        "defaultImpact": "Eligible patients face ongoing coverage redetermination hurdles and higher out-of-pocket prescription costs.",
         "defaultDocket": "HHS / CMS Federal Register",
-        "sources": ["Congress.gov", "HHS.gov"],
+        "defaultUrl": "https://www.federalregister.gov/agencies/centers-for-medicare-medicaid-services",
+        "sources": [
+            {"label": "Congress.gov", "url": "https://www.congress.gov"},
+            {"label": "CMS.gov", "url": "https://www.cms.gov/newsroom"},
+        ],
     },
     {
         "id": "voting-rights",
@@ -59,13 +87,18 @@ PILLAR_CONFIG = [
         "title": "Voting Rights & Election Administration",
         "status": "SCOTUS Pending",
         "statusCategory": "scotus",
-        "keywords": ["voting rights", "ballot", "election", "voter", "redistricting"],
-        "newsQuery": "supreme court voting rights OR ballot OR election",
+        "keywords": ["voting rights", "ballot", "election", "voter", "redistricting", "poll"],
+        "courtQuery": '"voting" OR "ballot" OR "redistricting"',
+        "newsQuery": '("Supreme Court" OR "federal court") ("voting rights" OR "mail ballot" OR "redistricting")',
         "defaultActor": "House & Senate Judiciary",
         "defaultFrictionActor": "SCOTUS Shadow Docket & State Suits",
-        "defaultImpact": "Mail-ballot receipt windows and voter-roll challenge rules remain unsettled across key states.",
-        "defaultDocket": "SupremeCourt.gov Docket",
-        "sources": ["Democracy Docket", "SupremeCourt.gov"],
+        "defaultImpact": "Mail-ballot receipt windows and voter-roll challenge rules remain unsettled across key battleground states.",
+        "defaultDocket": "SupremeCourt.gov Emergency Docket",
+        "defaultUrl": "https://www.supremecourt.gov/docket/docket.aspx",
+        "sources": [
+            {"label": "Democracy Docket", "url": "https://www.democracydocket.com"},
+            {"label": "SupremeCourt.gov", "url": "https://www.supremecourt.gov"},
+        ],
     },
     {
         "id": "immigration",
@@ -73,13 +106,18 @@ PILLAR_CONFIG = [
         "title": "ICE & Immigration Enforcement",
         "status": "Injunction Active",
         "statusCategory": "injunction",
-        "keywords": ["immigration", "ice", "detention", "asylum", "birthright", "dhs"],
-        "newsQuery": "federal court injunction ICE OR immigration enforcement",
+        "keywords": ["immigration", "ice", "detention", "asylum", "birthright", "dhs", "deportation"],
+        "courtQuery": '"Immigration and Customs Enforcement" OR "Department of Homeland Security"',
+        "newsQuery": 'federal court ("ICE" OR "immigration enforcement" OR "asylum") injunction OR ruling',
         "defaultActor": "House Appropriations & Oversight",
         "defaultFrictionActor": "DHS Directives & Circuit Appeals",
-        "defaultImpact": "Mixed-status families and asylum applicants face rapid policy shifts pending appellate rulings.",
-        "defaultDocket": "CourtListener Federal Docket",
-        "sources": ["CourtListener RECAP", "Clerk.House.gov"],
+        "defaultImpact": "Mixed-status families and asylum applicants face rapid enforcement shifts pending federal appellate rulings.",
+        "defaultDocket": "CourtListener DHS / ICE Dockets",
+        "defaultUrl": "https://www.courtlistener.com/?q=%22Immigration+and+Customs+Enforcement%22&type=d&order_by=dateFiled+desc",
+        "sources": [
+            {"label": "CourtListener RECAP", "url": "https://www.courtlistener.com"},
+            {"label": "Clerk.House.gov", "url": "https://clerk.house.gov/Votes"},
+        ],
     },
     {
         "id": "ai-datacenters",
@@ -88,12 +126,17 @@ PILLAR_CONFIG = [
         "status": "Blocked",
         "statusCategory": "blocked",
         "keywords": ["artificial intelligence", "data center", "grid", "ferc", "electricity", "ratepayer"],
-        "newsQuery": "AI data center electric grid OR FERC OR congress AI",
+        "courtQuery": '"Federal Energy Regulatory Commission" OR "data center"',
+        "newsQuery": '("AI data center" OR "data centers") ("electric grid" OR "FERC" OR "ratepayers" OR congress)',
         "defaultActor": "House Science & Energy Committees",
         "defaultFrictionActor": "FERC & Executive Preemption Order",
-        "defaultImpact": "Residential ratepayers in data-center corridors face rising utility infrastructure surcharges.",
+        "defaultImpact": "Residential ratepayers in high-growth data-center corridors face rising utility transmission surcharges.",
         "defaultDocket": "FERC & Congress.gov Tracker",
-        "sources": ["Congress.gov", "FERC.gov"],
+        "defaultUrl": "https://www.ferc.gov/news-events/news",
+        "sources": [
+            {"label": "Congress.gov", "url": "https://www.congress.gov"},
+            {"label": "FERC.gov", "url": "https://www.ferc.gov"},
+        ],
     },
     {
         "id": "epstein-transparency",
@@ -101,19 +144,34 @@ PILLAR_CONFIG = [
         "title": "Epstein Files & Transparency",
         "status": "Injunction Active",
         "statusCategory": "injunction",
-        "keywords": ["epstein", "unseal", "foia", "transparency", "flight logs"],
-        "newsQuery": "Jeffrey Epstein files OR DOJ release OR unsealed documents",
-        "defaultActor": "House Oversight Committee",
+        "keywords": ["epstein", "unseal", "foia", "transparency", "maxwell"],
+        "courtQuery": '"Jeffrey Epstein" OR "Epstein Files Transparency" OR "Ghislaine Maxwell"',
+        "newsQuery": '"Jeffrey Epstein" ("files" OR "DOJ" OR "Transparency Act" OR "unsealed" OR "House Oversight")',
+        "defaultActor": "Congress & House Oversight",
         "defaultFrictionActor": "DOJ Redaction Stays & FOIA Litigation",
-        "defaultImpact": "Survivors and the public await unredacted financial ledgers, flight records, and institutional accountability.",
-        "defaultDocket": "Justice.gov/epstein & FOIA Dockets",
-        "sources": ["CourtListener RECAP", "House Oversight", "DOJ Releases"],
+        "defaultImpact": "Survivors and the public await release of roughly 2 million withheld pages, unredacted co-conspirator records, and financial ledgers.",
+        "defaultDocket": "Justice.gov/epstein & EFTA II",
+        "defaultUrl": "https://www.justice.gov/epstein",
+        "sources": [
+            {"label": "DOJ Epstein Library", "url": "https://www.justice.gov/epstein"},
+            {"label": "CourtListener RECAP", "url": "https://www.courtlistener.com/?q=%22Jeffrey+Epstein%22&type=d"},
+            {"label": "House Oversight", "url": "https://oversightdemocrats.house.gov"},
+        ],
     },
 ]
 
 
+def clean_html(raw: str) -> str:
+    if not raw:
+        return ""
+    text = html.unescape(raw)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text
+
+
 def fetch_json(url: str, headers: dict | None = None) -> dict:
-    req = urllib.request.Request(url, headers=headers or {"User-Agent": "PoliticalPulseBot/1.0"})
+    req = urllib.request.Request(url, headers=headers or {"User-Agent": "PoliticalPulseBot/2.0"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
@@ -121,8 +179,8 @@ def fetch_json(url: str, headers: dict | None = None) -> dict:
 def fetch_recent_congress_bills() -> list[dict]:
     if not CONGRESS_API_KEY:
         return []
-    since = (datetime.now(timezone.utc) - timedelta(days=8)).strftime("%Y-%m-%dT00:00:00Z")
-    url = f"https://api.congress.gov/v3/bill?fromDateTime={since}&limit=60&api_key={CONGRESS_API_KEY}"
+    since = (datetime.now(timezone.utc) - timedelta(days=10)).strftime("%Y-%m-%dT00:00:00Z")
+    url = f"https://api.congress.gov/v3/bill?fromDateTime={since}&limit=80&api_key={CONGRESS_API_KEY}"
     try:
         data = fetch_json(url)
         return data.get("bills", [])
@@ -138,12 +196,12 @@ def fetch_courtlistener_dockets(query: str) -> list[dict]:
     url = f"https://www.courtlistener.com/api/rest/v4/search/?q={encoded}&type=d&order_by=dateFiled+desc"
     headers = {
         "Authorization": f"Token {COURTLISTENER_TOKEN}",
-        "User-Agent": "PoliticalPulseBot/1.0",
+        "User-Agent": "PoliticalPulseBot/2.0",
     }
     try:
         time.sleep(13)  # Respects 5 requests/minute free tier
         data = fetch_json(url, headers=headers)
-        return data.get("results", [])[:3]
+        return data.get("results", [])[:4]
     except Exception as e:
         print(f"CourtListener fetch warning: {e}")
         return []
@@ -153,16 +211,28 @@ def fetch_google_news_rss(query: str) -> list[dict]:
     encoded = urllib.parse.quote(f"{query} when:7d")
     url = f"https://news.google.com/rss/search?q={encoded}&hl=en-US&gl=US&ceid=US:en"
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "PoliticalPulseBot/1.0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "PoliticalPulseBot/2.0"})
         with urllib.request.urlopen(req, timeout=15) as resp:
             xml_bytes = resp.read()
         root = ET.fromstring(xml_bytes)
         items = []
-        for item in root.findall("./channel/item")[:3]:
-            title = (item.findtext("title") or "").strip()
+        for item in root.findall("./channel/item")[:5]:
+            raw_title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
             pub_date = (item.findtext("pubDate") or "").strip()
-            source = (item.findtext("source") or "News Wire").strip()
-            items.append({"title": title, "pubDate": pub_date, "source": source})
+            source_el = item.find("source")
+            source = (source_el.text if source_el is not None and source_el.text else "News Wire").strip()
+            source_url = (source_el.attrib.get("url") if source_el is not None else "") or link
+            desc = clean_html(item.findtext("description") or "")
+            if desc.startswith(raw_title):
+                desc = desc[len(raw_title):].strip(" -–—")
+            items.append({
+                "title": raw_title,
+                "url": link or source_url,
+                "pubDate": pub_date,
+                "source": source,
+                "summary": desc if len(desc) > 25 else f"Reported by {source} — click Open Primary Source to read full investigative coverage.",
+            })
         return items
     except Exception as e:
         print(f"News RSS warning: {e}")
@@ -179,6 +249,21 @@ def format_short_date(raw_date: str, fallback: str) -> str:
         except ValueError:
             continue
     return fallback
+
+
+def congress_bill_url(bill: dict) -> str:
+    congress = bill.get("congress", 119)
+    btype = (bill.get("type") or "HR").lower()
+    type_slug = {
+        "hr": "house-bill",
+        "s": "senate-bill",
+        "hjres": "house-joint-resolution",
+        "sjres": "senate-joint-resolution",
+        "hres": "house-resolution",
+        "sres": "senate-resolution",
+    }.get(btype, "house-bill")
+    num = bill.get("number", "")
+    return f"https://www.congress.gov/bill/{congress}th-congress/{type_slug}/{num}"
 
 
 def build_edition() -> dict:
@@ -210,9 +295,7 @@ def build_edition() -> dict:
                 break
 
         news_items = fetch_google_news_rss(cfg["newsQuery"])
-        docket_hits = []
-        if cfg["id"] in ("immigration", "epstein-transparency", "corruption"):
-            docket_hits = fetch_courtlistener_dockets(cfg["keywords"][0])
+        docket_hits = fetch_courtlistener_dockets(cfg["courtQuery"])
 
         if matched_bill:
             bills_count += 1
@@ -224,24 +307,30 @@ def build_edition() -> dict:
             congress_summary = f"{bill_type} {bill_num}: {action_text}"
             docket_label = f"{bill_type} {bill_num}"
             docket_date = f"Updated {action_date}"
+            docket_url = congress_bill_url(matched_bill)
         else:
             bills_count += 1
-            action_date = short_today
+            action_date = format_short_date(news_items[0].get("pubDate", ""), short_today) if news_items else short_today
             top_headline = news_items[0]["title"] if news_items else cfg["defaultImpact"]
-            congress_summary = f"Committee & oversight tracking active: {top_headline}"
+            congress_summary = f"Committee & oversight tracking: {top_headline}"
             docket_label = cfg["defaultDocket"]
             docket_date = f"Tracked {short_today}"
+            docket_url = news_items[0]["url"] if news_items else cfg["defaultUrl"]
 
         if docket_hits:
             top_case = docket_hits[0]
             case_name = top_case.get("caseName", "Federal Docket")
             docket_no = top_case.get("docketNumber", "")
+            court_name = top_case.get("court", "Federal Court")
             filed_date = format_short_date(top_case.get("dateFiled", ""), short_today)
-            friction_summary = f"Active federal litigation in {case_name} ({docket_no}) testing executive compliance and disclosure."
+            abs_url = top_case.get("absolute_url", "")
+            case_url = f"https://www.courtlistener.com{abs_url}" if abs_url.startswith("/") else cfg["defaultUrl"]
+            friction_summary = f"Active litigation in {case_name} ({docket_no}, {court_name}) testing executive compliance and disclosure."
             friction_date = filed_date
             if docket_no:
-                docket_label = f"{docket_no} • {case_name[:36]}"
+                docket_label = f"{docket_no} • {case_name[:34]}"
                 docket_date = f"Filed {filed_date}"
+                docket_url = case_url
         elif len(news_items) > 1:
             friction_summary = f"Latest development ({news_items[1]['source']}): {news_items[1]['title']}"
             friction_date = format_short_date(news_items[1].get("pubDate", ""), short_today)
@@ -254,21 +343,52 @@ def build_edition() -> dict:
         elif cfg["statusCategory"] == "scotus":
             scotus_count += 1
 
-        votes = []
-        for item in news_items[:3]:
-            votes.append({
-                "member": item["title"][:72],
-                "districtOrState": item["source"],
-                "vote": "Tracked",
-                "voteDate": format_short_date(item.get("pubDate", ""), short_today),
+        records = []
+        if matched_bill:
+            records.append({
+                "kind": "Legislation",
+                "title": f"{matched_bill.get('type', 'Bill')} {matched_bill.get('number', '')} — {matched_bill.get('title', '')}",
+                "source": "Congress.gov",
+                "date": action_date,
+                "summary": matched_bill.get("latestAction", {}).get("text", "Active congressional measure."),
+                "url": congress_bill_url(matched_bill),
             })
-        if not votes:
-            votes.append({
-                "member": "Committee & Docket Monitor",
-                "districtOrState": cfg["sources"][0],
-                "vote": "Active",
-                "voteDate": short_today,
+
+        for case in docket_hits[:2]:
+            c_name = case.get("caseName", "Federal Court Docket")
+            c_no = case.get("docketNumber", "")
+            c_court = case.get("court", "Federal Court")
+            c_date = format_short_date(case.get("dateFiled", ""), short_today)
+            c_abs = case.get("absolute_url", "")
+            c_url = f"https://www.courtlistener.com{c_abs}" if c_abs.startswith("/") else "https://www.courtlistener.com"
+            records.append({
+                "kind": "Court Docket",
+                "title": f"{c_no}: {c_name}" if c_no else c_name,
+                "source": f"CourtListener ({c_court})",
+                "date": c_date,
+                "summary": f"Nature of suit: {case.get('suitNature') or 'Federal civil/FOIA docket'}. Assigned judge: {case.get('assignedTo') or 'See docket'}.",
+                "url": c_url,
             })
+
+        for item in news_items[:4]:
+            records.append({
+                "kind": "Investigative & News",
+                "title": item["title"],
+                "source": item["source"],
+                "date": format_short_date(item.get("pubDate", ""), short_today),
+                "summary": item["summary"],
+                "url": item["url"],
+            })
+
+        votes = [
+            {
+                "member": r["title"][:76],
+                "districtOrState": r["source"],
+                "vote": r["kind"],
+                "voteDate": r["date"],
+            }
+            for r in records[:4]
+        ]
 
         pillars_out.append({
             "id": cfg["id"],
@@ -289,7 +409,10 @@ def build_edition() -> dict:
             "realWorldImpact": cfg["defaultImpact"],
             "keyDocketOrBill": docket_label,
             "docketDate": docket_date,
-            "sources": cfg["sources"],
+            "docketUrl": docket_url,
+            "sources": [s["label"] for s in cfg["sources"]],
+            "sourceLinks": cfg["sources"],
+            "evidenceItems": records,
             "sampleVotes": votes,
         })
 
